@@ -1,6 +1,6 @@
 {
   "title": "Digital Chaotic Maps: Computational Reproducibility Framework",
-  "description": "Source code, archived reference matrices, experimental results and verification tools for exact finite-state analysis of digital chaotic maps.",
+  "description": "Source code, archived reference matrices, experimental results and verification tools for exact finite-state analysis of digital chaotic maps. Python source code is licensed under MIT; author-owned research data, figures and documentation are licensed under CC BY 4.0 instead of MIT. See LICENSE-DATA.md for the licensing scope and attribution.",
   "creators": [
     {
       "name": "Milani, Bahar",
@@ -15,5 +15,6 @@
     "functional graphs",
     "quantization",
     "reproducible research"
-  ]
+  ],
+  "license": "mit"
 }
