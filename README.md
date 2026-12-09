@@ -1,5 +1,6 @@
 # Digital Chaotic Maps
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24992369.svg)](https://doi.org/10.5281/zenodo.24992369)
 Computational reproducibility package for **Finite-State Dynamics and Attractor Accessibility of Digital Chaotic Maps under Quantization and Parameter Variation**.
 
 **Author:** Bahar Milani — Bandırma Onyedi Eylül University, Türkiye. [ORCID](https://orcid.org/0000-0002-5295-4215).
