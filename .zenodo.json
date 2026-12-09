@@ -1,0 +1,19 @@
+{
+  "title": "Digital Chaotic Maps: Computational Reproducibility Framework",
+  "description": "Source code, archived reference matrices, experimental results and verification tools for exact finite-state analysis of digital chaotic maps.",
+  "creators": [
+    {
+      "name": "Milani, Bahar",
+      "affiliation": "Bandırma Onyedi Eylül University",
+      "orcid": "0000-0002-5295-4215"
+    }
+  ],
+  "upload_type": "software",
+  "version": "1.0.0",
+  "keywords": [
+    "digital chaotic maps",
+    "functional graphs",
+    "quantization",
+    "reproducible research"
+  ]
+}
