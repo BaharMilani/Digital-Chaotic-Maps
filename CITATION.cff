@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the version-specific archived release."
+message: "If you use this software or its computational results, please cite this release."
 title: "Digital Chaotic Maps: Computational Reproducibility Framework"
 type: software
 authors:
@@ -7,6 +7,16 @@ authors:
     given-names: Bahar
     affiliation: "Bandırma Onyedi Eylül University"
     orcid: "https://orcid.org/0000-0002-5295-4215"
-version: 1.0.0
-license: MIT
+version: "1.0.0"
+date-released: 2026-12-09
+doi: "10.5281/zenodo.24992369"
 repository-code: "https://github.com/BaharMilani/Digital-Chaotic-Maps"
+url: "https://doi.org/10.5281/zenodo.24992369"
+license: MIT
+keywords:
+  - Digital chaotic maps
+  - Finite-state dynamics
+  - Functional graphs
+  - Attractor accessibility
+  - Quantization
+  - Reproducible research
