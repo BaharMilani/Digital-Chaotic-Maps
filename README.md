@@ -36,7 +36,11 @@ Original scientific modules and experiment scripts remain at the root to preserv
 
 ## Citation and reuse
 
-See `CITATION.cff` for author and version metadata. Cite the version-specific Zenodo DOI when it becomes available; no DOI has yet been assigned in this package. See `LICENSE` for the current rights notice. Do not infer an open-source grant before the author approves it.
+See `CITATION.cff` for author and version metadata. Cite the version-specific Zenodo DOI when it becomes available; no DOI has yet been assigned in this package. Repository: https://github.com/BaharMilani/Digital-Chaotic-Maps.
+
+## License
+
+Python source code is licensed under the [MIT License](LICENSE). Author-owned research data, figures and documentation are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), instead of MIT. See [LICENSE-DATA.md](LICENSE-DATA.md) for scope, exclusions and attribution guidance. The manuscript itself is not covered by these grants.
 
 ## Original experimental documentation
 
