@@ -8,3 +8,5 @@ authors:
     affiliation: "Bandırma Onyedi Eylül University"
     orcid: "https://orcid.org/0000-0002-5295-4215"
 version: 1.0.0
+license: MIT
+repository-code: "https://github.com/BaharMilani/Digital-Chaotic-Maps"
