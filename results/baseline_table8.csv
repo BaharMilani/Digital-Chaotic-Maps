@@ -1,0 +1,10 @@
+bits,map,msb_const,lsb_const,msb_shorter_pct,lsb_shorter_pct,mean_msb_period,mean_lsb_period
+8,Logistic,3,3,0.0,0.0,3.9648,3.9648
+8,Symmetric tent,1,1,0.0,0.0,7.9727,7.9727
+8,Skew-tent p=3/8,1,1,0.0,0.0,26.3125,26.3125
+12,Logistic,3,11,0.0,0.195,8.9585,8.9546
+12,Symmetric tent,1,1,0.0,0.0,11.9973,11.9973
+12,Skew-tent p=3/8,10,1,0.22,0.0,54.5454,54.5476
+16,Logistic,3,3,0.0,0.0,89.5226,89.5226
+16,Symmetric tent,1,1,0.0,0.0,15.9998,15.9998
+16,Skew-tent p=3/8,1,1,0.0,0.0,464.3269,464.3269

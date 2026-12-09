@@ -1,0 +1,4 @@
+Local verification environment: Python 3.13.5, NumPy 2.3.5, Numba 0.65.1.
+Deterministic outputs, endpoint verification and configuration-level references were regenerated locally.
+The two grid-level matrices were archived inputs reused explicitly; their shapes, nesting, shared columns, and summary statistics were independently verified.
+The author's Windows console output independently reports matching rounded grid-level summary statistics. The author's latest raw CSVs are not included.

@@ -1,0 +1,2501 @@
+map,replicate,max_period
+Logistic,1,61
+Logistic,2,79
+Logistic,3,63
+Logistic,4,347
+Logistic,5,111
+Logistic,6,22
+Logistic,7,110
+Logistic,8,75
+Logistic,9,54
+Logistic,10,46
+Logistic,11,24
+Logistic,12,143
+Logistic,13,87
+Logistic,14,311
+Logistic,15,39
+Logistic,16,96
+Logistic,17,85
+Logistic,18,115
+Logistic,19,39
+Logistic,20,30
+Logistic,21,48
+Logistic,22,218
+Logistic,23,179
+Logistic,24,30
+Logistic,25,61
+Logistic,26,67
+Logistic,27,115
+Logistic,28,102
+Logistic,29,4
+Logistic,30,198
+Logistic,31,91
+Logistic,32,76
+Logistic,33,116
+Logistic,34,227
+Logistic,35,48
+Logistic,36,206
+Logistic,37,41
+Logistic,38,180
+Logistic,39,245
+Logistic,40,80
+Logistic,41,139
+Logistic,42,83
+Logistic,43,208
+Logistic,44,173
+Logistic,45,126
+Logistic,46,104
+Logistic,47,72
+Logistic,48,54
+Logistic,49,13
+Logistic,50,207
+Logistic,51,130
+Logistic,52,33
+Logistic,53,207
+Logistic,54,48
+Logistic,55,52
+Logistic,56,77
+Logistic,57,137
+Logistic,58,3
+Logistic,59,111
+Logistic,60,64
+Logistic,61,236
+Logistic,62,55
+Logistic,63,240
+Logistic,64,135
+Logistic,65,81
+Logistic,66,134
+Logistic,67,95
+Logistic,68,106
+Logistic,69,192
+Logistic,70,31
+Logistic,71,271
+Logistic,72,157
+Logistic,73,21
+Logistic,74,97
+Logistic,75,186
+Logistic,76,98
+Logistic,77,15
+Logistic,78,56
+Logistic,79,297
+Logistic,80,58
+Logistic,81,83
+Logistic,82,11
+Logistic,83,76
+Logistic,84,101
+Logistic,85,121
+Logistic,86,233
+Logistic,87,110
+Logistic,88,203
+Logistic,89,117
+Logistic,90,10
+Logistic,91,157
+Logistic,92,119
+Logistic,93,53
+Logistic,94,153
+Logistic,95,101
+Logistic,96,100
+Logistic,97,266
+Logistic,98,200
+Logistic,99,53
+Logistic,100,83
+Logistic,101,100
+Logistic,102,210
+Logistic,103,32
+Logistic,104,68
+Logistic,105,79
+Logistic,106,127
+Logistic,107,112
+Logistic,108,87
+Logistic,109,13
+Logistic,110,35
+Logistic,111,195
+Logistic,112,201
+Logistic,113,102
+Logistic,114,105
+Logistic,115,172
+Logistic,116,104
+Logistic,117,101
+Logistic,118,174
+Logistic,119,74
+Logistic,120,65
+Logistic,121,126
+Logistic,122,90
+Logistic,123,100
+Logistic,124,153
+Logistic,125,17
+Logistic,126,53
+Logistic,127,60
+Logistic,128,59
+Logistic,129,236
+Logistic,130,252
+Logistic,131,113
+Logistic,132,166
+Logistic,133,165
+Logistic,134,253
+Logistic,135,78
+Logistic,136,81
+Logistic,137,26
+Logistic,138,62
+Logistic,139,6
+Logistic,140,78
+Logistic,141,229
+Logistic,142,58
+Logistic,143,79
+Logistic,144,123
+Logistic,145,73
+Logistic,146,219
+Logistic,147,256
+Logistic,148,162
+Logistic,149,71
+Logistic,150,22
+Logistic,151,190
+Logistic,152,83
+Logistic,153,61
+Logistic,154,180
+Logistic,155,14
+Logistic,156,99
+Logistic,157,113
+Logistic,158,98
+Logistic,159,83
+Logistic,160,173
+Logistic,161,92
+Logistic,162,79
+Logistic,163,184
+Logistic,164,72
+Logistic,165,199
+Logistic,166,43
+Logistic,167,45
+Logistic,168,254
+Logistic,169,50
+Logistic,170,117
+Logistic,171,68
+Logistic,172,155
+Logistic,173,49
+Logistic,174,74
+Logistic,175,68
+Logistic,176,135
+Logistic,177,238
+Logistic,178,93
+Logistic,179,60
+Logistic,180,52
+Logistic,181,86
+Logistic,182,114
+Logistic,183,240
+Logistic,184,178
+Logistic,185,117
+Logistic,186,110
+Logistic,187,119
+Logistic,188,142
+Logistic,189,69
+Logistic,190,58
+Logistic,191,33
+Logistic,192,81
+Logistic,193,226
+Logistic,194,60
+Logistic,195,103
+Logistic,196,115
+Logistic,197,172
+Logistic,198,180
+Logistic,199,186
+Logistic,200,98
+Logistic,201,163
+Logistic,202,196
+Logistic,203,74
+Logistic,204,51
+Logistic,205,71
+Logistic,206,139
+Logistic,207,44
+Logistic,208,217
+Logistic,209,80
+Logistic,210,48
+Logistic,211,40
+Logistic,212,243
+Logistic,213,131
+Logistic,214,122
+Logistic,215,38
+Logistic,216,42
+Logistic,217,18
+Logistic,218,188
+Logistic,219,244
+Logistic,220,190
+Logistic,221,107
+Logistic,222,114
+Logistic,223,144
+Logistic,224,170
+Logistic,225,252
+Logistic,226,182
+Logistic,227,55
+Logistic,228,137
+Logistic,229,77
+Logistic,230,62
+Logistic,231,279
+Logistic,232,98
+Logistic,233,191
+Logistic,234,80
+Logistic,235,70
+Logistic,236,137
+Logistic,237,64
+Logistic,238,70
+Logistic,239,134
+Logistic,240,96
+Logistic,241,111
+Logistic,242,200
+Logistic,243,87
+Logistic,244,95
+Logistic,245,625
+Logistic,246,181
+Logistic,247,15
+Logistic,248,85
+Logistic,249,93
+Logistic,250,52
+Logistic,251,219
+Logistic,252,200
+Logistic,253,339
+Logistic,254,77
+Logistic,255,23
+Logistic,256,215
+Logistic,257,35
+Logistic,258,188
+Logistic,259,129
+Logistic,260,55
+Logistic,261,52
+Logistic,262,122
+Logistic,263,102
+Logistic,264,112
+Logistic,265,4
+Logistic,266,103
+Logistic,267,121
+Logistic,268,92
+Logistic,269,68
+Logistic,270,223
+Logistic,271,110
+Logistic,272,59
+Logistic,273,101
+Logistic,274,149
+Logistic,275,281
+Logistic,276,224
+Logistic,277,52
+Logistic,278,22
+Logistic,279,207
+Logistic,280,316
+Logistic,281,88
+Logistic,282,59
+Logistic,283,72
+Logistic,284,133
+Logistic,285,131
+Logistic,286,21
+Logistic,287,116
+Logistic,288,47
+Logistic,289,150
+Logistic,290,111
+Logistic,291,99
+Logistic,292,145
+Logistic,293,135
+Logistic,294,64
+Logistic,295,243
+Logistic,296,134
+Logistic,297,147
+Logistic,298,31
+Logistic,299,96
+Logistic,300,144
+Logistic,301,79
+Logistic,302,91
+Logistic,303,189
+Logistic,304,76
+Logistic,305,219
+Logistic,306,114
+Logistic,307,60
+Logistic,308,172
+Logistic,309,26
+Logistic,310,178
+Logistic,311,27
+Logistic,312,14
+Logistic,313,39
+Logistic,314,129
+Logistic,315,331
+Logistic,316,168
+Logistic,317,28
+Logistic,318,312
+Logistic,319,175
+Logistic,320,128
+Logistic,321,50
+Logistic,322,100
+Logistic,323,56
+Logistic,324,31
+Logistic,325,43
+Logistic,326,77
+Logistic,327,108
+Logistic,328,64
+Logistic,329,129
+Logistic,330,219
+Logistic,331,88
+Logistic,332,143
+Logistic,333,247
+Logistic,334,72
+Logistic,335,40
+Logistic,336,65
+Logistic,337,155
+Logistic,338,235
+Logistic,339,60
+Logistic,340,74
+Logistic,341,152
+Logistic,342,86
+Logistic,343,66
+Logistic,344,84
+Logistic,345,92
+Logistic,346,85
+Logistic,347,31
+Logistic,348,110
+Logistic,349,103
+Logistic,350,11
+Logistic,351,202
+Logistic,352,237
+Logistic,353,19
+Logistic,354,34
+Logistic,355,103
+Logistic,356,87
+Logistic,357,41
+Logistic,358,167
+Logistic,359,40
+Logistic,360,37
+Logistic,361,276
+Logistic,362,15
+Logistic,363,52
+Logistic,364,55
+Logistic,365,158
+Logistic,366,186
+Logistic,367,105
+Logistic,368,105
+Logistic,369,150
+Logistic,370,159
+Logistic,371,97
+Logistic,372,76
+Logistic,373,200
+Logistic,374,36
+Logistic,375,165
+Logistic,376,55
+Logistic,377,158
+Logistic,378,141
+Logistic,379,16
+Logistic,380,52
+Logistic,381,383
+Logistic,382,38
+Logistic,383,142
+Logistic,384,64
+Logistic,385,11
+Logistic,386,59
+Logistic,387,123
+Logistic,388,402
+Logistic,389,220
+Logistic,390,110
+Logistic,391,42
+Logistic,392,127
+Logistic,393,61
+Logistic,394,258
+Logistic,395,66
+Logistic,396,44
+Logistic,397,75
+Logistic,398,51
+Logistic,399,41
+Logistic,400,77
+Logistic,401,130
+Logistic,402,115
+Logistic,403,42
+Logistic,404,120
+Logistic,405,100
+Logistic,406,188
+Logistic,407,66
+Logistic,408,71
+Logistic,409,200
+Logistic,410,132
+Logistic,411,62
+Logistic,412,248
+Logistic,413,87
+Logistic,414,90
+Logistic,415,142
+Logistic,416,74
+Logistic,417,153
+Logistic,418,115
+Logistic,419,235
+Logistic,420,42
+Logistic,421,72
+Logistic,422,129
+Logistic,423,50
+Logistic,424,22
+Logistic,425,125
+Logistic,426,80
+Logistic,427,125
+Logistic,428,95
+Logistic,429,82
+Logistic,430,156
+Logistic,431,128
+Logistic,432,51
+Logistic,433,73
+Logistic,434,48
+Logistic,435,192
+Logistic,436,107
+Logistic,437,9
+Logistic,438,59
+Logistic,439,211
+Logistic,440,64
+Logistic,441,53
+Logistic,442,117
+Logistic,443,29
+Logistic,444,17
+Logistic,445,139
+Logistic,446,159
+Logistic,447,40
+Logistic,448,52
+Logistic,449,112
+Logistic,450,150
+Logistic,451,75
+Logistic,452,60
+Logistic,453,95
+Logistic,454,374
+Logistic,455,69
+Logistic,456,57
+Logistic,457,285
+Logistic,458,80
+Logistic,459,24
+Logistic,460,101
+Logistic,461,207
+Logistic,462,210
+Logistic,463,212
+Logistic,464,71
+Logistic,465,52
+Logistic,466,42
+Logistic,467,262
+Logistic,468,158
+Logistic,469,52
+Logistic,470,188
+Logistic,471,263
+Logistic,472,91
+Logistic,473,131
+Logistic,474,81
+Logistic,475,86
+Logistic,476,97
+Logistic,477,149
+Logistic,478,127
+Logistic,479,126
+Logistic,480,62
+Logistic,481,107
+Logistic,482,55
+Logistic,483,73
+Logistic,484,27
+Logistic,485,177
+Logistic,486,57
+Logistic,487,45
+Logistic,488,34
+Logistic,489,227
+Logistic,490,202
+Logistic,491,54
+Logistic,492,10
+Logistic,493,130
+Logistic,494,163
+Logistic,495,62
+Logistic,496,124
+Logistic,497,158
+Logistic,498,204
+Logistic,499,69
+Logistic,500,73
+Symmetric tent,1,117
+Symmetric tent,2,296
+Symmetric tent,3,283
+Symmetric tent,4,465
+Symmetric tent,5,391
+Symmetric tent,6,267
+Symmetric tent,7,9
+Symmetric tent,8,258
+Symmetric tent,9,71
+Symmetric tent,10,133
+Symmetric tent,11,160
+Symmetric tent,12,259
+Symmetric tent,13,96
+Symmetric tent,14,122
+Symmetric tent,15,139
+Symmetric tent,16,34
+Symmetric tent,17,70
+Symmetric tent,18,217
+Symmetric tent,19,293
+Symmetric tent,20,71
+Symmetric tent,21,148
+Symmetric tent,22,97
+Symmetric tent,23,145
+Symmetric tent,24,348
+Symmetric tent,25,157
+Symmetric tent,26,339
+Symmetric tent,27,148
+Symmetric tent,28,88
+Symmetric tent,29,179
+Symmetric tent,30,74
+Symmetric tent,31,246
+Symmetric tent,32,179
+Symmetric tent,33,115
+Symmetric tent,34,127
+Symmetric tent,35,286
+Symmetric tent,36,248
+Symmetric tent,37,181
+Symmetric tent,38,582
+Symmetric tent,39,18
+Symmetric tent,40,170
+Symmetric tent,41,380
+Symmetric tent,42,224
+Symmetric tent,43,148
+Symmetric tent,44,122
+Symmetric tent,45,412
+Symmetric tent,46,92
+Symmetric tent,47,310
+Symmetric tent,48,129
+Symmetric tent,49,184
+Symmetric tent,50,329
+Symmetric tent,51,192
+Symmetric tent,52,259
+Symmetric tent,53,346
+Symmetric tent,54,261
+Symmetric tent,55,140
+Symmetric tent,56,207
+Symmetric tent,57,295
+Symmetric tent,58,98
+Symmetric tent,59,533
+Symmetric tent,60,126
+Symmetric tent,61,45
+Symmetric tent,62,78
+Symmetric tent,63,28
+Symmetric tent,64,96
+Symmetric tent,65,204
+Symmetric tent,66,247
+Symmetric tent,67,158
+Symmetric tent,68,94
+Symmetric tent,69,291
+Symmetric tent,70,174
+Symmetric tent,71,201
+Symmetric tent,72,283
+Symmetric tent,73,301
+Symmetric tent,74,38
+Symmetric tent,75,27
+Symmetric tent,76,16
+Symmetric tent,77,91
+Symmetric tent,78,66
+Symmetric tent,79,440
+Symmetric tent,80,134
+Symmetric tent,81,65
+Symmetric tent,82,299
+Symmetric tent,83,294
+Symmetric tent,84,65
+Symmetric tent,85,127
+Symmetric tent,86,209
+Symmetric tent,87,153
+Symmetric tent,88,210
+Symmetric tent,89,177
+Symmetric tent,90,180
+Symmetric tent,91,202
+Symmetric tent,92,167
+Symmetric tent,93,288
+Symmetric tent,94,144
+Symmetric tent,95,92
+Symmetric tent,96,47
+Symmetric tent,97,220
+Symmetric tent,98,72
+Symmetric tent,99,207
+Symmetric tent,100,255
+Symmetric tent,101,228
+Symmetric tent,102,265
+Symmetric tent,103,159
+Symmetric tent,104,91
+Symmetric tent,105,75
+Symmetric tent,106,123
+Symmetric tent,107,147
+Symmetric tent,108,41
+Symmetric tent,109,239
+Symmetric tent,110,12
+Symmetric tent,111,89
+Symmetric tent,112,150
+Symmetric tent,113,554
+Symmetric tent,114,389
+Symmetric tent,115,275
+Symmetric tent,116,407
+Symmetric tent,117,192
+Symmetric tent,118,382
+Symmetric tent,119,216
+Symmetric tent,120,376
+Symmetric tent,121,361
+Symmetric tent,122,441
+Symmetric tent,123,195
+Symmetric tent,124,243
+Symmetric tent,125,89
+Symmetric tent,126,149
+Symmetric tent,127,260
+Symmetric tent,128,570
+Symmetric tent,129,439
+Symmetric tent,130,49
+Symmetric tent,131,497
+Symmetric tent,132,281
+Symmetric tent,133,393
+Symmetric tent,134,80
+Symmetric tent,135,238
+Symmetric tent,136,141
+Symmetric tent,137,225
+Symmetric tent,138,101
+Symmetric tent,139,197
+Symmetric tent,140,237
+Symmetric tent,141,64
+Symmetric tent,142,75
+Symmetric tent,143,88
+Symmetric tent,144,521
+Symmetric tent,145,160
+Symmetric tent,146,308
+Symmetric tent,147,210
+Symmetric tent,148,138
+Symmetric tent,149,454
+Symmetric tent,150,170
+Symmetric tent,151,471
+Symmetric tent,152,120
+Symmetric tent,153,260
+Symmetric tent,154,144
+Symmetric tent,155,172
+Symmetric tent,156,30
+Symmetric tent,157,98
+Symmetric tent,158,203
+Symmetric tent,159,193
+Symmetric tent,160,54
+Symmetric tent,161,201
+Symmetric tent,162,125
+Symmetric tent,163,179
+Symmetric tent,164,381
+Symmetric tent,165,122
+Symmetric tent,166,87
+Symmetric tent,167,318
+Symmetric tent,168,32
+Symmetric tent,169,263
+Symmetric tent,170,26
+Symmetric tent,171,263
+Symmetric tent,172,52
+Symmetric tent,173,221
+Symmetric tent,174,351
+Symmetric tent,175,402
+Symmetric tent,176,468
+Symmetric tent,177,406
+Symmetric tent,178,295
+Symmetric tent,179,49
+Symmetric tent,180,140
+Symmetric tent,181,105
+Symmetric tent,182,451
+Symmetric tent,183,185
+Symmetric tent,184,373
+Symmetric tent,185,92
+Symmetric tent,186,105
+Symmetric tent,187,343
+Symmetric tent,188,322
+Symmetric tent,189,116
+Symmetric tent,190,216
+Symmetric tent,191,35
+Symmetric tent,192,108
+Symmetric tent,193,90
+Symmetric tent,194,422
+Symmetric tent,195,137
+Symmetric tent,196,199
+Symmetric tent,197,448
+Symmetric tent,198,72
+Symmetric tent,199,212
+Symmetric tent,200,387
+Symmetric tent,201,398
+Symmetric tent,202,337
+Symmetric tent,203,131
+Symmetric tent,204,92
+Symmetric tent,205,263
+Symmetric tent,206,353
+Symmetric tent,207,207
+Symmetric tent,208,242
+Symmetric tent,209,157
+Symmetric tent,210,91
+Symmetric tent,211,162
+Symmetric tent,212,269
+Symmetric tent,213,157
+Symmetric tent,214,247
+Symmetric tent,215,129
+Symmetric tent,216,49
+Symmetric tent,217,283
+Symmetric tent,218,302
+Symmetric tent,219,306
+Symmetric tent,220,293
+Symmetric tent,221,346
+Symmetric tent,222,168
+Symmetric tent,223,203
+Symmetric tent,224,65
+Symmetric tent,225,274
+Symmetric tent,226,127
+Symmetric tent,227,135
+Symmetric tent,228,296
+Symmetric tent,229,308
+Symmetric tent,230,253
+Symmetric tent,231,318
+Symmetric tent,232,250
+Symmetric tent,233,405
+Symmetric tent,234,114
+Symmetric tent,235,308
+Symmetric tent,236,130
+Symmetric tent,237,38
+Symmetric tent,238,137
+Symmetric tent,239,136
+Symmetric tent,240,190
+Symmetric tent,241,114
+Symmetric tent,242,145
+Symmetric tent,243,406
+Symmetric tent,244,152
+Symmetric tent,245,133
+Symmetric tent,246,542
+Symmetric tent,247,383
+Symmetric tent,248,162
+Symmetric tent,249,380
+Symmetric tent,250,99
+Symmetric tent,251,143
+Symmetric tent,252,287
+Symmetric tent,253,105
+Symmetric tent,254,233
+Symmetric tent,255,273
+Symmetric tent,256,694
+Symmetric tent,257,77
+Symmetric tent,258,280
+Symmetric tent,259,352
+Symmetric tent,260,275
+Symmetric tent,261,63
+Symmetric tent,262,194
+Symmetric tent,263,148
+Symmetric tent,264,77
+Symmetric tent,265,259
+Symmetric tent,266,143
+Symmetric tent,267,248
+Symmetric tent,268,446
+Symmetric tent,269,376
+Symmetric tent,270,142
+Symmetric tent,271,302
+Symmetric tent,272,153
+Symmetric tent,273,66
+Symmetric tent,274,198
+Symmetric tent,275,340
+Symmetric tent,276,278
+Symmetric tent,277,176
+Symmetric tent,278,70
+Symmetric tent,279,46
+Symmetric tent,280,208
+Symmetric tent,281,150
+Symmetric tent,282,90
+Symmetric tent,283,400
+Symmetric tent,284,224
+Symmetric tent,285,113
+Symmetric tent,286,209
+Symmetric tent,287,236
+Symmetric tent,288,420
+Symmetric tent,289,114
+Symmetric tent,290,334
+Symmetric tent,291,266
+Symmetric tent,292,332
+Symmetric tent,293,207
+Symmetric tent,294,67
+Symmetric tent,295,252
+Symmetric tent,296,68
+Symmetric tent,297,360
+Symmetric tent,298,87
+Symmetric tent,299,64
+Symmetric tent,300,145
+Symmetric tent,301,110
+Symmetric tent,302,179
+Symmetric tent,303,20
+Symmetric tent,304,240
+Symmetric tent,305,161
+Symmetric tent,306,268
+Symmetric tent,307,163
+Symmetric tent,308,207
+Symmetric tent,309,162
+Symmetric tent,310,193
+Symmetric tent,311,307
+Symmetric tent,312,222
+Symmetric tent,313,273
+Symmetric tent,314,528
+Symmetric tent,315,69
+Symmetric tent,316,526
+Symmetric tent,317,631
+Symmetric tent,318,300
+Symmetric tent,319,156
+Symmetric tent,320,273
+Symmetric tent,321,154
+Symmetric tent,322,118
+Symmetric tent,323,133
+Symmetric tent,324,307
+Symmetric tent,325,108
+Symmetric tent,326,122
+Symmetric tent,327,342
+Symmetric tent,328,60
+Symmetric tent,329,288
+Symmetric tent,330,47
+Symmetric tent,331,55
+Symmetric tent,332,278
+Symmetric tent,333,96
+Symmetric tent,334,261
+Symmetric tent,335,187
+Symmetric tent,336,159
+Symmetric tent,337,149
+Symmetric tent,338,220
+Symmetric tent,339,433
+Symmetric tent,340,89
+Symmetric tent,341,127
+Symmetric tent,342,178
+Symmetric tent,343,78
+Symmetric tent,344,370
+Symmetric tent,345,192
+Symmetric tent,346,80
+Symmetric tent,347,152
+Symmetric tent,348,236
+Symmetric tent,349,245
+Symmetric tent,350,112
+Symmetric tent,351,80
+Symmetric tent,352,227
+Symmetric tent,353,207
+Symmetric tent,354,38
+Symmetric tent,355,66
+Symmetric tent,356,319
+Symmetric tent,357,259
+Symmetric tent,358,285
+Symmetric tent,359,149
+Symmetric tent,360,185
+Symmetric tent,361,181
+Symmetric tent,362,79
+Symmetric tent,363,375
+Symmetric tent,364,123
+Symmetric tent,365,535
+Symmetric tent,366,85
+Symmetric tent,367,55
+Symmetric tent,368,112
+Symmetric tent,369,41
+Symmetric tent,370,414
+Symmetric tent,371,29
+Symmetric tent,372,65
+Symmetric tent,373,30
+Symmetric tent,374,126
+Symmetric tent,375,202
+Symmetric tent,376,421
+Symmetric tent,377,245
+Symmetric tent,378,231
+Symmetric tent,379,160
+Symmetric tent,380,375
+Symmetric tent,381,342
+Symmetric tent,382,92
+Symmetric tent,383,156
+Symmetric tent,384,341
+Symmetric tent,385,147
+Symmetric tent,386,185
+Symmetric tent,387,566
+Symmetric tent,388,171
+Symmetric tent,389,180
+Symmetric tent,390,118
+Symmetric tent,391,184
+Symmetric tent,392,458
+Symmetric tent,393,124
+Symmetric tent,394,92
+Symmetric tent,395,66
+Symmetric tent,396,237
+Symmetric tent,397,89
+Symmetric tent,398,67
+Symmetric tent,399,271
+Symmetric tent,400,76
+Symmetric tent,401,440
+Symmetric tent,402,262
+Symmetric tent,403,235
+Symmetric tent,404,127
+Symmetric tent,405,189
+Symmetric tent,406,521
+Symmetric tent,407,161
+Symmetric tent,408,88
+Symmetric tent,409,239
+Symmetric tent,410,91
+Symmetric tent,411,219
+Symmetric tent,412,106
+Symmetric tent,413,71
+Symmetric tent,414,39
+Symmetric tent,415,174
+Symmetric tent,416,193
+Symmetric tent,417,186
+Symmetric tent,418,201
+Symmetric tent,419,284
+Symmetric tent,420,45
+Symmetric tent,421,169
+Symmetric tent,422,180
+Symmetric tent,423,518
+Symmetric tent,424,288
+Symmetric tent,425,30
+Symmetric tent,426,185
+Symmetric tent,427,359
+Symmetric tent,428,80
+Symmetric tent,429,246
+Symmetric tent,430,487
+Symmetric tent,431,148
+Symmetric tent,432,71
+Symmetric tent,433,63
+Symmetric tent,434,152
+Symmetric tent,435,205
+Symmetric tent,436,16
+Symmetric tent,437,26
+Symmetric tent,438,128
+Symmetric tent,439,84
+Symmetric tent,440,190
+Symmetric tent,441,242
+Symmetric tent,442,259
+Symmetric tent,443,145
+Symmetric tent,444,116
+Symmetric tent,445,48
+Symmetric tent,446,132
+Symmetric tent,447,129
+Symmetric tent,448,188
+Symmetric tent,449,269
+Symmetric tent,450,433
+Symmetric tent,451,221
+Symmetric tent,452,529
+Symmetric tent,453,70
+Symmetric tent,454,173
+Symmetric tent,455,213
+Symmetric tent,456,258
+Symmetric tent,457,44
+Symmetric tent,458,93
+Symmetric tent,459,158
+Symmetric tent,460,402
+Symmetric tent,461,285
+Symmetric tent,462,380
+Symmetric tent,463,196
+Symmetric tent,464,101
+Symmetric tent,465,150
+Symmetric tent,466,237
+Symmetric tent,467,112
+Symmetric tent,468,116
+Symmetric tent,469,59
+Symmetric tent,470,443
+Symmetric tent,471,153
+Symmetric tent,472,89
+Symmetric tent,473,569
+Symmetric tent,474,335
+Symmetric tent,475,307
+Symmetric tent,476,188
+Symmetric tent,477,142
+Symmetric tent,478,530
+Symmetric tent,479,84
+Symmetric tent,480,278
+Symmetric tent,481,184
+Symmetric tent,482,24
+Symmetric tent,483,388
+Symmetric tent,484,47
+Symmetric tent,485,51
+Symmetric tent,486,163
+Symmetric tent,487,228
+Symmetric tent,488,75
+Symmetric tent,489,236
+Symmetric tent,490,180
+Symmetric tent,491,194
+Symmetric tent,492,164
+Symmetric tent,493,37
+Symmetric tent,494,180
+Symmetric tent,495,114
+Symmetric tent,496,78
+Symmetric tent,497,252
+Symmetric tent,498,54
+Symmetric tent,499,80
+Symmetric tent,500,125
+Skew-tent p=3/8,1,588
+Skew-tent p=3/8,2,151
+Skew-tent p=3/8,3,548
+Skew-tent p=3/8,4,365
+Skew-tent p=3/8,5,432
+Skew-tent p=3/8,6,649
+Skew-tent p=3/8,7,322
+Skew-tent p=3/8,8,53
+Skew-tent p=3/8,9,228
+Skew-tent p=3/8,10,763
+Skew-tent p=3/8,11,372
+Skew-tent p=3/8,12,562
+Skew-tent p=3/8,13,737
+Skew-tent p=3/8,14,639
+Skew-tent p=3/8,15,185
+Skew-tent p=3/8,16,1065
+Skew-tent p=3/8,17,879
+Skew-tent p=3/8,18,259
+Skew-tent p=3/8,19,1054
+Skew-tent p=3/8,20,280
+Skew-tent p=3/8,21,237
+Skew-tent p=3/8,22,491
+Skew-tent p=3/8,23,150
+Skew-tent p=3/8,24,254
+Skew-tent p=3/8,25,230
+Skew-tent p=3/8,26,173
+Skew-tent p=3/8,27,528
+Skew-tent p=3/8,28,434
+Skew-tent p=3/8,29,215
+Skew-tent p=3/8,30,408
+Skew-tent p=3/8,31,321
+Skew-tent p=3/8,32,84
+Skew-tent p=3/8,33,241
+Skew-tent p=3/8,34,250
+Skew-tent p=3/8,35,275
+Skew-tent p=3/8,36,525
+Skew-tent p=3/8,37,338
+Skew-tent p=3/8,38,31
+Skew-tent p=3/8,39,510
+Skew-tent p=3/8,40,367
+Skew-tent p=3/8,41,144
+Skew-tent p=3/8,42,268
+Skew-tent p=3/8,43,827
+Skew-tent p=3/8,44,491
+Skew-tent p=3/8,45,20
+Skew-tent p=3/8,46,367
+Skew-tent p=3/8,47,429
+Skew-tent p=3/8,48,597
+Skew-tent p=3/8,49,540
+Skew-tent p=3/8,50,458
+Skew-tent p=3/8,51,219
+Skew-tent p=3/8,52,405
+Skew-tent p=3/8,53,466
+Skew-tent p=3/8,54,279
+Skew-tent p=3/8,55,570
+Skew-tent p=3/8,56,519
+Skew-tent p=3/8,57,246
+Skew-tent p=3/8,58,419
+Skew-tent p=3/8,59,287
+Skew-tent p=3/8,60,689
+Skew-tent p=3/8,61,138
+Skew-tent p=3/8,62,469
+Skew-tent p=3/8,63,654
+Skew-tent p=3/8,64,309
+Skew-tent p=3/8,65,915
+Skew-tent p=3/8,66,352
+Skew-tent p=3/8,67,517
+Skew-tent p=3/8,68,287
+Skew-tent p=3/8,69,139
+Skew-tent p=3/8,70,1080
+Skew-tent p=3/8,71,173
+Skew-tent p=3/8,72,46
+Skew-tent p=3/8,73,413
+Skew-tent p=3/8,74,286
+Skew-tent p=3/8,75,227
+Skew-tent p=3/8,76,66
+Skew-tent p=3/8,77,493
+Skew-tent p=3/8,78,396
+Skew-tent p=3/8,79,345
+Skew-tent p=3/8,80,1021
+Skew-tent p=3/8,81,567
+Skew-tent p=3/8,82,290
+Skew-tent p=3/8,83,521
+Skew-tent p=3/8,84,282
+Skew-tent p=3/8,85,360
+Skew-tent p=3/8,86,585
+Skew-tent p=3/8,87,74
+Skew-tent p=3/8,88,76
+Skew-tent p=3/8,89,489
+Skew-tent p=3/8,90,93
+Skew-tent p=3/8,91,284
+Skew-tent p=3/8,92,406
+Skew-tent p=3/8,93,364
+Skew-tent p=3/8,94,235
+Skew-tent p=3/8,95,176
+Skew-tent p=3/8,96,441
+Skew-tent p=3/8,97,166
+Skew-tent p=3/8,98,495
+Skew-tent p=3/8,99,879
+Skew-tent p=3/8,100,490
+Skew-tent p=3/8,101,323
+Skew-tent p=3/8,102,226
+Skew-tent p=3/8,103,105
+Skew-tent p=3/8,104,450
+Skew-tent p=3/8,105,107
+Skew-tent p=3/8,106,185
+Skew-tent p=3/8,107,677
+Skew-tent p=3/8,108,397
+Skew-tent p=3/8,109,584
+Skew-tent p=3/8,110,255
+Skew-tent p=3/8,111,371
+Skew-tent p=3/8,112,425
+Skew-tent p=3/8,113,664
+Skew-tent p=3/8,114,190
+Skew-tent p=3/8,115,778
+Skew-tent p=3/8,116,86
+Skew-tent p=3/8,117,461
+Skew-tent p=3/8,118,306
+Skew-tent p=3/8,119,734
+Skew-tent p=3/8,120,269
+Skew-tent p=3/8,121,342
+Skew-tent p=3/8,122,222
+Skew-tent p=3/8,123,256
+Skew-tent p=3/8,124,518
+Skew-tent p=3/8,125,177
+Skew-tent p=3/8,126,308
+Skew-tent p=3/8,127,222
+Skew-tent p=3/8,128,86
+Skew-tent p=3/8,129,600
+Skew-tent p=3/8,130,47
+Skew-tent p=3/8,131,525
+Skew-tent p=3/8,132,40
+Skew-tent p=3/8,133,494
+Skew-tent p=3/8,134,392
+Skew-tent p=3/8,135,349
+Skew-tent p=3/8,136,272
+Skew-tent p=3/8,137,273
+Skew-tent p=3/8,138,282
+Skew-tent p=3/8,139,198
+Skew-tent p=3/8,140,378
+Skew-tent p=3/8,141,449
+Skew-tent p=3/8,142,395
+Skew-tent p=3/8,143,688
+Skew-tent p=3/8,144,301
+Skew-tent p=3/8,145,207
+Skew-tent p=3/8,146,725
+Skew-tent p=3/8,147,711
+Skew-tent p=3/8,148,34
+Skew-tent p=3/8,149,574
+Skew-tent p=3/8,150,442
+Skew-tent p=3/8,151,240
+Skew-tent p=3/8,152,139
+Skew-tent p=3/8,153,529
+Skew-tent p=3/8,154,710
+Skew-tent p=3/8,155,452
+Skew-tent p=3/8,156,790
+Skew-tent p=3/8,157,315
+Skew-tent p=3/8,158,828
+Skew-tent p=3/8,159,433
+Skew-tent p=3/8,160,59
+Skew-tent p=3/8,161,309
+Skew-tent p=3/8,162,486
+Skew-tent p=3/8,163,323
+Skew-tent p=3/8,164,243
+Skew-tent p=3/8,165,157
+Skew-tent p=3/8,166,386
+Skew-tent p=3/8,167,101
+Skew-tent p=3/8,168,319
+Skew-tent p=3/8,169,238
+Skew-tent p=3/8,170,81
+Skew-tent p=3/8,171,137
+Skew-tent p=3/8,172,323
+Skew-tent p=3/8,173,448
+Skew-tent p=3/8,174,282
+Skew-tent p=3/8,175,236
+Skew-tent p=3/8,176,200
+Skew-tent p=3/8,177,451
+Skew-tent p=3/8,178,998
+Skew-tent p=3/8,179,541
+Skew-tent p=3/8,180,206
+Skew-tent p=3/8,181,44
+Skew-tent p=3/8,182,210
+Skew-tent p=3/8,183,321
+Skew-tent p=3/8,184,434
+Skew-tent p=3/8,185,124
+Skew-tent p=3/8,186,478
+Skew-tent p=3/8,187,634
+Skew-tent p=3/8,188,518
+Skew-tent p=3/8,189,1107
+Skew-tent p=3/8,190,268
+Skew-tent p=3/8,191,529
+Skew-tent p=3/8,192,706
+Skew-tent p=3/8,193,152
+Skew-tent p=3/8,194,441
+Skew-tent p=3/8,195,283
+Skew-tent p=3/8,196,415
+Skew-tent p=3/8,197,128
+Skew-tent p=3/8,198,125
+Skew-tent p=3/8,199,172
+Skew-tent p=3/8,200,601
+Skew-tent p=3/8,201,93
+Skew-tent p=3/8,202,167
+Skew-tent p=3/8,203,328
+Skew-tent p=3/8,204,216
+Skew-tent p=3/8,205,285
+Skew-tent p=3/8,206,206
+Skew-tent p=3/8,207,403
+Skew-tent p=3/8,208,618
+Skew-tent p=3/8,209,271
+Skew-tent p=3/8,210,293
+Skew-tent p=3/8,211,378
+Skew-tent p=3/8,212,201
+Skew-tent p=3/8,213,161
+Skew-tent p=3/8,214,500
+Skew-tent p=3/8,215,455
+Skew-tent p=3/8,216,1457
+Skew-tent p=3/8,217,203
+Skew-tent p=3/8,218,56
+Skew-tent p=3/8,219,336
+Skew-tent p=3/8,220,556
+Skew-tent p=3/8,221,265
+Skew-tent p=3/8,222,567
+Skew-tent p=3/8,223,198
+Skew-tent p=3/8,224,232
+Skew-tent p=3/8,225,155
+Skew-tent p=3/8,226,439
+Skew-tent p=3/8,227,175
+Skew-tent p=3/8,228,309
+Skew-tent p=3/8,229,281
+Skew-tent p=3/8,230,370
+Skew-tent p=3/8,231,430
+Skew-tent p=3/8,232,595
+Skew-tent p=3/8,233,589
+Skew-tent p=3/8,234,90
+Skew-tent p=3/8,235,223
+Skew-tent p=3/8,236,340
+Skew-tent p=3/8,237,705
+Skew-tent p=3/8,238,140
+Skew-tent p=3/8,239,342
+Skew-tent p=3/8,240,995
+Skew-tent p=3/8,241,448
+Skew-tent p=3/8,242,604
+Skew-tent p=3/8,243,404
+Skew-tent p=3/8,244,426
+Skew-tent p=3/8,245,599
+Skew-tent p=3/8,246,118
+Skew-tent p=3/8,247,123
+Skew-tent p=3/8,248,1163
+Skew-tent p=3/8,249,109
+Skew-tent p=3/8,250,251
+Skew-tent p=3/8,251,428
+Skew-tent p=3/8,252,156
+Skew-tent p=3/8,253,245
+Skew-tent p=3/8,254,175
+Skew-tent p=3/8,255,499
+Skew-tent p=3/8,256,201
+Skew-tent p=3/8,257,337
+Skew-tent p=3/8,258,49
+Skew-tent p=3/8,259,306
+Skew-tent p=3/8,260,297
+Skew-tent p=3/8,261,572
+Skew-tent p=3/8,262,231
+Skew-tent p=3/8,263,389
+Skew-tent p=3/8,264,748
+Skew-tent p=3/8,265,216
+Skew-tent p=3/8,266,282
+Skew-tent p=3/8,267,175
+Skew-tent p=3/8,268,535
+Skew-tent p=3/8,269,595
+Skew-tent p=3/8,270,147
+Skew-tent p=3/8,271,156
+Skew-tent p=3/8,272,606
+Skew-tent p=3/8,273,291
+Skew-tent p=3/8,274,194
+Skew-tent p=3/8,275,265
+Skew-tent p=3/8,276,441
+Skew-tent p=3/8,277,179
+Skew-tent p=3/8,278,358
+Skew-tent p=3/8,279,243
+Skew-tent p=3/8,280,874
+Skew-tent p=3/8,281,228
+Skew-tent p=3/8,282,570
+Skew-tent p=3/8,283,370
+Skew-tent p=3/8,284,514
+Skew-tent p=3/8,285,462
+Skew-tent p=3/8,286,576
+Skew-tent p=3/8,287,655
+Skew-tent p=3/8,288,125
+Skew-tent p=3/8,289,219
+Skew-tent p=3/8,290,540
+Skew-tent p=3/8,291,915
+Skew-tent p=3/8,292,921
+Skew-tent p=3/8,293,527
+Skew-tent p=3/8,294,158
+Skew-tent p=3/8,295,375
+Skew-tent p=3/8,296,516
+Skew-tent p=3/8,297,401
+Skew-tent p=3/8,298,204
+Skew-tent p=3/8,299,137
+Skew-tent p=3/8,300,412
+Skew-tent p=3/8,301,431
+Skew-tent p=3/8,302,1203
+Skew-tent p=3/8,303,788
+Skew-tent p=3/8,304,297
+Skew-tent p=3/8,305,609
+Skew-tent p=3/8,306,222
+Skew-tent p=3/8,307,557
+Skew-tent p=3/8,308,492
+Skew-tent p=3/8,309,114
+Skew-tent p=3/8,310,636
+Skew-tent p=3/8,311,114
+Skew-tent p=3/8,312,348
+Skew-tent p=3/8,313,277
+Skew-tent p=3/8,314,115
+Skew-tent p=3/8,315,202
+Skew-tent p=3/8,316,630
+Skew-tent p=3/8,317,537
+Skew-tent p=3/8,318,497
+Skew-tent p=3/8,319,347
+Skew-tent p=3/8,320,198
+Skew-tent p=3/8,321,199
+Skew-tent p=3/8,322,190
+Skew-tent p=3/8,323,347
+Skew-tent p=3/8,324,274
+Skew-tent p=3/8,325,225
+Skew-tent p=3/8,326,775
+Skew-tent p=3/8,327,380
+Skew-tent p=3/8,328,326
+Skew-tent p=3/8,329,189
+Skew-tent p=3/8,330,212
+Skew-tent p=3/8,331,800
+Skew-tent p=3/8,332,266
+Skew-tent p=3/8,333,261
+Skew-tent p=3/8,334,273
+Skew-tent p=3/8,335,113
+Skew-tent p=3/8,336,906
+Skew-tent p=3/8,337,568
+Skew-tent p=3/8,338,684
+Skew-tent p=3/8,339,138
+Skew-tent p=3/8,340,518
+Skew-tent p=3/8,341,313
+Skew-tent p=3/8,342,442
+Skew-tent p=3/8,343,511
+Skew-tent p=3/8,344,448
+Skew-tent p=3/8,345,741
+Skew-tent p=3/8,346,414
+Skew-tent p=3/8,347,292
+Skew-tent p=3/8,348,472
+Skew-tent p=3/8,349,16
+Skew-tent p=3/8,350,125
+Skew-tent p=3/8,351,228
+Skew-tent p=3/8,352,208
+Skew-tent p=3/8,353,1019
+Skew-tent p=3/8,354,243
+Skew-tent p=3/8,355,154
+Skew-tent p=3/8,356,738
+Skew-tent p=3/8,357,103
+Skew-tent p=3/8,358,834
+Skew-tent p=3/8,359,106
+Skew-tent p=3/8,360,30
+Skew-tent p=3/8,361,119
+Skew-tent p=3/8,362,194
+Skew-tent p=3/8,363,236
+Skew-tent p=3/8,364,890
+Skew-tent p=3/8,365,840
+Skew-tent p=3/8,366,415
+Skew-tent p=3/8,367,92
+Skew-tent p=3/8,368,365
+Skew-tent p=3/8,369,198
+Skew-tent p=3/8,370,184
+Skew-tent p=3/8,371,227
+Skew-tent p=3/8,372,521
+Skew-tent p=3/8,373,271
+Skew-tent p=3/8,374,171
+Skew-tent p=3/8,375,110
+Skew-tent p=3/8,376,193
+Skew-tent p=3/8,377,689
+Skew-tent p=3/8,378,181
+Skew-tent p=3/8,379,265
+Skew-tent p=3/8,380,345
+Skew-tent p=3/8,381,371
+Skew-tent p=3/8,382,344
+Skew-tent p=3/8,383,112
+Skew-tent p=3/8,384,322
+Skew-tent p=3/8,385,62
+Skew-tent p=3/8,386,138
+Skew-tent p=3/8,387,156
+Skew-tent p=3/8,388,326
+Skew-tent p=3/8,389,495
+Skew-tent p=3/8,390,288
+Skew-tent p=3/8,391,1039
+Skew-tent p=3/8,392,661
+Skew-tent p=3/8,393,399
+Skew-tent p=3/8,394,401
+Skew-tent p=3/8,395,47
+Skew-tent p=3/8,396,737
+Skew-tent p=3/8,397,277
+Skew-tent p=3/8,398,89
+Skew-tent p=3/8,399,725
+Skew-tent p=3/8,400,564
+Skew-tent p=3/8,401,694
+Skew-tent p=3/8,402,316
+Skew-tent p=3/8,403,86
+Skew-tent p=3/8,404,127
+Skew-tent p=3/8,405,456
+Skew-tent p=3/8,406,463
+Skew-tent p=3/8,407,483
+Skew-tent p=3/8,408,537
+Skew-tent p=3/8,409,887
+Skew-tent p=3/8,410,345
+Skew-tent p=3/8,411,435
+Skew-tent p=3/8,412,404
+Skew-tent p=3/8,413,748
+Skew-tent p=3/8,414,107
+Skew-tent p=3/8,415,475
+Skew-tent p=3/8,416,276
+Skew-tent p=3/8,417,464
+Skew-tent p=3/8,418,289
+Skew-tent p=3/8,419,144
+Skew-tent p=3/8,420,328
+Skew-tent p=3/8,421,274
+Skew-tent p=3/8,422,199
+Skew-tent p=3/8,423,470
+Skew-tent p=3/8,424,948
+Skew-tent p=3/8,425,319
+Skew-tent p=3/8,426,136
+Skew-tent p=3/8,427,380
+Skew-tent p=3/8,428,565
+Skew-tent p=3/8,429,1613
+Skew-tent p=3/8,430,364
+Skew-tent p=3/8,431,539
+Skew-tent p=3/8,432,1077
+Skew-tent p=3/8,433,187
+Skew-tent p=3/8,434,205
+Skew-tent p=3/8,435,895
+Skew-tent p=3/8,436,173
+Skew-tent p=3/8,437,469
+Skew-tent p=3/8,438,1428
+Skew-tent p=3/8,439,19
+Skew-tent p=3/8,440,381
+Skew-tent p=3/8,441,211
+Skew-tent p=3/8,442,129
+Skew-tent p=3/8,443,198
+Skew-tent p=3/8,444,164
+Skew-tent p=3/8,445,1355
+Skew-tent p=3/8,446,343
+Skew-tent p=3/8,447,94
+Skew-tent p=3/8,448,768
+Skew-tent p=3/8,449,185
+Skew-tent p=3/8,450,299
+Skew-tent p=3/8,451,89
+Skew-tent p=3/8,452,596
+Skew-tent p=3/8,453,316
+Skew-tent p=3/8,454,155
+Skew-tent p=3/8,455,303
+Skew-tent p=3/8,456,298
+Skew-tent p=3/8,457,884
+Skew-tent p=3/8,458,387
+Skew-tent p=3/8,459,371
+Skew-tent p=3/8,460,340
+Skew-tent p=3/8,461,384
+Skew-tent p=3/8,462,239
+Skew-tent p=3/8,463,87
+Skew-tent p=3/8,464,193
+Skew-tent p=3/8,465,570
+Skew-tent p=3/8,466,473
+Skew-tent p=3/8,467,375
+Skew-tent p=3/8,468,258
+Skew-tent p=3/8,469,181
+Skew-tent p=3/8,470,585
+Skew-tent p=3/8,471,50
+Skew-tent p=3/8,472,204
+Skew-tent p=3/8,473,415
+Skew-tent p=3/8,474,554
+Skew-tent p=3/8,475,112
+Skew-tent p=3/8,476,157
+Skew-tent p=3/8,477,445
+Skew-tent p=3/8,478,321
+Skew-tent p=3/8,479,848
+Skew-tent p=3/8,480,289
+Skew-tent p=3/8,481,60
+Skew-tent p=3/8,482,196
+Skew-tent p=3/8,483,345
+Skew-tent p=3/8,484,243
+Skew-tent p=3/8,485,291
+Skew-tent p=3/8,486,751
+Skew-tent p=3/8,487,519
+Skew-tent p=3/8,488,100
+Skew-tent p=3/8,489,410
+Skew-tent p=3/8,490,557
+Skew-tent p=3/8,491,1265
+Skew-tent p=3/8,492,584
+Skew-tent p=3/8,493,524
+Skew-tent p=3/8,494,1189
+Skew-tent p=3/8,495,656
+Skew-tent p=3/8,496,570
+Skew-tent p=3/8,497,112
+Skew-tent p=3/8,498,363
+Skew-tent p=3/8,499,178
+Skew-tent p=3/8,500,777
+Skew-tent p=23/32,1,2616
+Skew-tent p=23/32,2,616
+Skew-tent p=23/32,3,1247
+Skew-tent p=23/32,4,881
+Skew-tent p=23/32,5,1003
+Skew-tent p=23/32,6,322
+Skew-tent p=23/32,7,278
+Skew-tent p=23/32,8,797
+Skew-tent p=23/32,9,1222
+Skew-tent p=23/32,10,157
+Skew-tent p=23/32,11,392
+Skew-tent p=23/32,12,562
+Skew-tent p=23/32,13,1001
+Skew-tent p=23/32,14,819
+Skew-tent p=23/32,15,401
+Skew-tent p=23/32,16,672
+Skew-tent p=23/32,17,939
+Skew-tent p=23/32,18,275
+Skew-tent p=23/32,19,1096
+Skew-tent p=23/32,20,790
+Skew-tent p=23/32,21,313
+Skew-tent p=23/32,22,491
+Skew-tent p=23/32,23,560
+Skew-tent p=23/32,24,734
+Skew-tent p=23/32,25,612
+Skew-tent p=23/32,26,630
+Skew-tent p=23/32,27,1155
+Skew-tent p=23/32,28,223
+Skew-tent p=23/32,29,1320
+Skew-tent p=23/32,30,579
+Skew-tent p=23/32,31,381
+Skew-tent p=23/32,32,1703
+Skew-tent p=23/32,33,1101
+Skew-tent p=23/32,34,1892
+Skew-tent p=23/32,35,675
+Skew-tent p=23/32,36,248
+Skew-tent p=23/32,37,1371
+Skew-tent p=23/32,38,1255
+Skew-tent p=23/32,39,1344
+Skew-tent p=23/32,40,480
+Skew-tent p=23/32,41,1003
+Skew-tent p=23/32,42,908
+Skew-tent p=23/32,43,735
+Skew-tent p=23/32,44,372
+Skew-tent p=23/32,45,701
+Skew-tent p=23/32,46,1055
+Skew-tent p=23/32,47,484
+Skew-tent p=23/32,48,261
+Skew-tent p=23/32,49,844
+Skew-tent p=23/32,50,720
+Skew-tent p=23/32,51,1016
+Skew-tent p=23/32,52,1588
+Skew-tent p=23/32,53,580
+Skew-tent p=23/32,54,552
+Skew-tent p=23/32,55,1057
+Skew-tent p=23/32,56,760
+Skew-tent p=23/32,57,1016
+Skew-tent p=23/32,58,1387
+Skew-tent p=23/32,59,433
+Skew-tent p=23/32,60,401
+Skew-tent p=23/32,61,724
+Skew-tent p=23/32,62,1086
+Skew-tent p=23/32,63,1126
+Skew-tent p=23/32,64,2659
+Skew-tent p=23/32,65,500
+Skew-tent p=23/32,66,1512
+Skew-tent p=23/32,67,559
+Skew-tent p=23/32,68,375
+Skew-tent p=23/32,69,818
+Skew-tent p=23/32,70,1077
+Skew-tent p=23/32,71,1156
+Skew-tent p=23/32,72,668
+Skew-tent p=23/32,73,918
+Skew-tent p=23/32,74,1986
+Skew-tent p=23/32,75,1236
+Skew-tent p=23/32,76,1536
+Skew-tent p=23/32,77,560
+Skew-tent p=23/32,78,468
+Skew-tent p=23/32,79,352
+Skew-tent p=23/32,80,944
+Skew-tent p=23/32,81,930
+Skew-tent p=23/32,82,858
+Skew-tent p=23/32,83,1248
+Skew-tent p=23/32,84,526
+Skew-tent p=23/32,85,756
+Skew-tent p=23/32,86,1814
+Skew-tent p=23/32,87,49
+Skew-tent p=23/32,88,848
+Skew-tent p=23/32,89,1272
+Skew-tent p=23/32,90,1313
+Skew-tent p=23/32,91,1422
+Skew-tent p=23/32,92,191
+Skew-tent p=23/32,93,1970
+Skew-tent p=23/32,94,331
+Skew-tent p=23/32,95,1257
+Skew-tent p=23/32,96,1805
+Skew-tent p=23/32,97,409
+Skew-tent p=23/32,98,483
+Skew-tent p=23/32,99,904
+Skew-tent p=23/32,100,156
+Skew-tent p=23/32,101,259
+Skew-tent p=23/32,102,1029
+Skew-tent p=23/32,103,387
+Skew-tent p=23/32,104,1283
+Skew-tent p=23/32,105,1888
+Skew-tent p=23/32,106,420
+Skew-tent p=23/32,107,660
+Skew-tent p=23/32,108,802
+Skew-tent p=23/32,109,601
+Skew-tent p=23/32,110,523
+Skew-tent p=23/32,111,587
+Skew-tent p=23/32,112,155
+Skew-tent p=23/32,113,939
+Skew-tent p=23/32,114,52
+Skew-tent p=23/32,115,1250
+Skew-tent p=23/32,116,261
+Skew-tent p=23/32,117,449
+Skew-tent p=23/32,118,1843
+Skew-tent p=23/32,119,342
+Skew-tent p=23/32,120,376
+Skew-tent p=23/32,121,266
+Skew-tent p=23/32,122,1268
+Skew-tent p=23/32,123,143
+Skew-tent p=23/32,124,649
+Skew-tent p=23/32,125,1040
+Skew-tent p=23/32,126,303
+Skew-tent p=23/32,127,885
+Skew-tent p=23/32,128,1087
+Skew-tent p=23/32,129,1039
+Skew-tent p=23/32,130,1514
+Skew-tent p=23/32,131,140
+Skew-tent p=23/32,132,958
+Skew-tent p=23/32,133,1033
+Skew-tent p=23/32,134,217
+Skew-tent p=23/32,135,40
+Skew-tent p=23/32,136,489
+Skew-tent p=23/32,137,660
+Skew-tent p=23/32,138,813
+Skew-tent p=23/32,139,311
+Skew-tent p=23/32,140,776
+Skew-tent p=23/32,141,1370
+Skew-tent p=23/32,142,912
+Skew-tent p=23/32,143,721
+Skew-tent p=23/32,144,282
+Skew-tent p=23/32,145,1070
+Skew-tent p=23/32,146,1294
+Skew-tent p=23/32,147,903
+Skew-tent p=23/32,148,323
+Skew-tent p=23/32,149,599
+Skew-tent p=23/32,150,555
+Skew-tent p=23/32,151,766
+Skew-tent p=23/32,152,2473
+Skew-tent p=23/32,153,1643
+Skew-tent p=23/32,154,681
+Skew-tent p=23/32,155,224
+Skew-tent p=23/32,156,665
+Skew-tent p=23/32,157,629
+Skew-tent p=23/32,158,282
+Skew-tent p=23/32,159,1390
+Skew-tent p=23/32,160,1358
+Skew-tent p=23/32,161,490
+Skew-tent p=23/32,162,503
+Skew-tent p=23/32,163,919
+Skew-tent p=23/32,164,157
+Skew-tent p=23/32,165,377
+Skew-tent p=23/32,166,153
+Skew-tent p=23/32,167,1364
+Skew-tent p=23/32,168,1563
+Skew-tent p=23/32,169,724
+Skew-tent p=23/32,170,588
+Skew-tent p=23/32,171,785
+Skew-tent p=23/32,172,407
+Skew-tent p=23/32,173,338
+Skew-tent p=23/32,174,319
+Skew-tent p=23/32,175,175
+Skew-tent p=23/32,176,570
+Skew-tent p=23/32,177,1088
+Skew-tent p=23/32,178,643
+Skew-tent p=23/32,179,466
+Skew-tent p=23/32,180,1301
+Skew-tent p=23/32,181,98
+Skew-tent p=23/32,182,22
+Skew-tent p=23/32,183,141
+Skew-tent p=23/32,184,998
+Skew-tent p=23/32,185,2026
+Skew-tent p=23/32,186,227
+Skew-tent p=23/32,187,599
+Skew-tent p=23/32,188,351
+Skew-tent p=23/32,189,1077
+Skew-tent p=23/32,190,558
+Skew-tent p=23/32,191,1185
+Skew-tent p=23/32,192,671
+Skew-tent p=23/32,193,1634
+Skew-tent p=23/32,194,1237
+Skew-tent p=23/32,195,639
+Skew-tent p=23/32,196,1370
+Skew-tent p=23/32,197,2073
+Skew-tent p=23/32,198,1701
+Skew-tent p=23/32,199,198
+Skew-tent p=23/32,200,518
+Skew-tent p=23/32,201,611
+Skew-tent p=23/32,202,2784
+Skew-tent p=23/32,203,600
+Skew-tent p=23/32,204,502
+Skew-tent p=23/32,205,783
+Skew-tent p=23/32,206,541
+Skew-tent p=23/32,207,441
+Skew-tent p=23/32,208,460
+Skew-tent p=23/32,209,1648
+Skew-tent p=23/32,210,669
+Skew-tent p=23/32,211,327
+Skew-tent p=23/32,212,1618
+Skew-tent p=23/32,213,86
+Skew-tent p=23/32,214,1659
+Skew-tent p=23/32,215,579
+Skew-tent p=23/32,216,453
+Skew-tent p=23/32,217,968
+Skew-tent p=23/32,218,1740
+Skew-tent p=23/32,219,1053
+Skew-tent p=23/32,220,273
+Skew-tent p=23/32,221,723
+Skew-tent p=23/32,222,1097
+Skew-tent p=23/32,223,1146
+Skew-tent p=23/32,224,273
+Skew-tent p=23/32,225,702
+Skew-tent p=23/32,226,560
+Skew-tent p=23/32,227,875
+Skew-tent p=23/32,228,1947
+Skew-tent p=23/32,229,559
+Skew-tent p=23/32,230,444
+Skew-tent p=23/32,231,681
+Skew-tent p=23/32,232,42
+Skew-tent p=23/32,233,1572
+Skew-tent p=23/32,234,486
+Skew-tent p=23/32,235,366
+Skew-tent p=23/32,236,892
+Skew-tent p=23/32,237,471
+Skew-tent p=23/32,238,932
+Skew-tent p=23/32,239,2297
+Skew-tent p=23/32,240,1957
+Skew-tent p=23/32,241,494
+Skew-tent p=23/32,242,1292
+Skew-tent p=23/32,243,422
+Skew-tent p=23/32,244,389
+Skew-tent p=23/32,245,798
+Skew-tent p=23/32,246,843
+Skew-tent p=23/32,247,1376
+Skew-tent p=23/32,248,216
+Skew-tent p=23/32,249,446
+Skew-tent p=23/32,250,596
+Skew-tent p=23/32,251,630
+Skew-tent p=23/32,252,244
+Skew-tent p=23/32,253,1783
+Skew-tent p=23/32,254,1489
+Skew-tent p=23/32,255,625
+Skew-tent p=23/32,256,572
+Skew-tent p=23/32,257,546
+Skew-tent p=23/32,258,481
+Skew-tent p=23/32,259,2046
+Skew-tent p=23/32,260,969
+Skew-tent p=23/32,261,1761
+Skew-tent p=23/32,262,1758
+Skew-tent p=23/32,263,701
+Skew-tent p=23/32,264,624
+Skew-tent p=23/32,265,1058
+Skew-tent p=23/32,266,654
+Skew-tent p=23/32,267,1439
+Skew-tent p=23/32,268,394
+Skew-tent p=23/32,269,376
+Skew-tent p=23/32,270,595
+Skew-tent p=23/32,271,1515
+Skew-tent p=23/32,272,1761
+Skew-tent p=23/32,273,534
+Skew-tent p=23/32,274,218
+Skew-tent p=23/32,275,1768
+Skew-tent p=23/32,276,1019
+Skew-tent p=23/32,277,696
+Skew-tent p=23/32,278,484
+Skew-tent p=23/32,279,519
+Skew-tent p=23/32,280,828
+Skew-tent p=23/32,281,666
+Skew-tent p=23/32,282,503
+Skew-tent p=23/32,283,1005
+Skew-tent p=23/32,284,1450
+Skew-tent p=23/32,285,1169
+Skew-tent p=23/32,286,1468
+Skew-tent p=23/32,287,213
+Skew-tent p=23/32,288,1289
+Skew-tent p=23/32,289,480
+Skew-tent p=23/32,290,687
+Skew-tent p=23/32,291,1135
+Skew-tent p=23/32,292,211
+Skew-tent p=23/32,293,747
+Skew-tent p=23/32,294,476
+Skew-tent p=23/32,295,199
+Skew-tent p=23/32,296,945
+Skew-tent p=23/32,297,946
+Skew-tent p=23/32,298,438
+Skew-tent p=23/32,299,1941
+Skew-tent p=23/32,300,259
+Skew-tent p=23/32,301,984
+Skew-tent p=23/32,302,949
+Skew-tent p=23/32,303,757
+Skew-tent p=23/32,304,1528
+Skew-tent p=23/32,305,610
+Skew-tent p=23/32,306,274
+Skew-tent p=23/32,307,1003
+Skew-tent p=23/32,308,156
+Skew-tent p=23/32,309,284
+Skew-tent p=23/32,310,427
+Skew-tent p=23/32,311,1279
+Skew-tent p=23/32,312,876
+Skew-tent p=23/32,313,928
+Skew-tent p=23/32,314,573
+Skew-tent p=23/32,315,1001
+Skew-tent p=23/32,316,1410
+Skew-tent p=23/32,317,483
+Skew-tent p=23/32,318,1395
+Skew-tent p=23/32,319,1127
+Skew-tent p=23/32,320,1459
+Skew-tent p=23/32,321,41
+Skew-tent p=23/32,322,235
+Skew-tent p=23/32,323,820
+Skew-tent p=23/32,324,154
+Skew-tent p=23/32,325,420
+Skew-tent p=23/32,326,944
+Skew-tent p=23/32,327,171
+Skew-tent p=23/32,328,395
+Skew-tent p=23/32,329,1566
+Skew-tent p=23/32,330,272
+Skew-tent p=23/32,331,202
+Skew-tent p=23/32,332,256
+Skew-tent p=23/32,333,189
+Skew-tent p=23/32,334,1215
+Skew-tent p=23/32,335,1764
+Skew-tent p=23/32,336,380
+Skew-tent p=23/32,337,583
+Skew-tent p=23/32,338,1757
+Skew-tent p=23/32,339,1468
+Skew-tent p=23/32,340,622
+Skew-tent p=23/32,341,795
+Skew-tent p=23/32,342,994
+Skew-tent p=23/32,343,210
+Skew-tent p=23/32,344,1104
+Skew-tent p=23/32,345,499
+Skew-tent p=23/32,346,729
+Skew-tent p=23/32,347,159
+Skew-tent p=23/32,348,732
+Skew-tent p=23/32,349,1336
+Skew-tent p=23/32,350,383
+Skew-tent p=23/32,351,279
+Skew-tent p=23/32,352,48
+Skew-tent p=23/32,353,1059
+Skew-tent p=23/32,354,1932
+Skew-tent p=23/32,355,1600
+Skew-tent p=23/32,356,2995
+Skew-tent p=23/32,357,824
+Skew-tent p=23/32,358,1727
+Skew-tent p=23/32,359,231
+Skew-tent p=23/32,360,453
+Skew-tent p=23/32,361,618
+Skew-tent p=23/32,362,177
+Skew-tent p=23/32,363,366
+Skew-tent p=23/32,364,839
+Skew-tent p=23/32,365,280
+Skew-tent p=23/32,366,122
+Skew-tent p=23/32,367,896
+Skew-tent p=23/32,368,1337
+Skew-tent p=23/32,369,1733
+Skew-tent p=23/32,370,504
+Skew-tent p=23/32,371,1201
+Skew-tent p=23/32,372,1642
+Skew-tent p=23/32,373,546
+Skew-tent p=23/32,374,740
+Skew-tent p=23/32,375,968
+Skew-tent p=23/32,376,2006
+Skew-tent p=23/32,377,93
+Skew-tent p=23/32,378,419
+Skew-tent p=23/32,379,994
+Skew-tent p=23/32,380,786
+Skew-tent p=23/32,381,587
+Skew-tent p=23/32,382,1659
+Skew-tent p=23/32,383,2443
+Skew-tent p=23/32,384,1100
+Skew-tent p=23/32,385,2201
+Skew-tent p=23/32,386,1367
+Skew-tent p=23/32,387,1067
+Skew-tent p=23/32,388,1622
+Skew-tent p=23/32,389,1225
+Skew-tent p=23/32,390,429
+Skew-tent p=23/32,391,1453
+Skew-tent p=23/32,392,1322
+Skew-tent p=23/32,393,713
+Skew-tent p=23/32,394,724
+Skew-tent p=23/32,395,307
+Skew-tent p=23/32,396,120
+Skew-tent p=23/32,397,564
+Skew-tent p=23/32,398,1965
+Skew-tent p=23/32,399,71
+Skew-tent p=23/32,400,669
+Skew-tent p=23/32,401,558
+Skew-tent p=23/32,402,46
+Skew-tent p=23/32,403,1002
+Skew-tent p=23/32,404,220
+Skew-tent p=23/32,405,1391
+Skew-tent p=23/32,406,730
+Skew-tent p=23/32,407,604
+Skew-tent p=23/32,408,442
+Skew-tent p=23/32,409,1080
+Skew-tent p=23/32,410,475
+Skew-tent p=23/32,411,811
+Skew-tent p=23/32,412,994
+Skew-tent p=23/32,413,2730
+Skew-tent p=23/32,414,768
+Skew-tent p=23/32,415,608
+Skew-tent p=23/32,416,1566
+Skew-tent p=23/32,417,907
+Skew-tent p=23/32,418,886
+Skew-tent p=23/32,419,237
+Skew-tent p=23/32,420,975
+Skew-tent p=23/32,421,846
+Skew-tent p=23/32,422,531
+Skew-tent p=23/32,423,639
+Skew-tent p=23/32,424,801
+Skew-tent p=23/32,425,259
+Skew-tent p=23/32,426,596
+Skew-tent p=23/32,427,295
+Skew-tent p=23/32,428,810
+Skew-tent p=23/32,429,1138
+Skew-tent p=23/32,430,153
+Skew-tent p=23/32,431,480
+Skew-tent p=23/32,432,1692
+Skew-tent p=23/32,433,2033
+Skew-tent p=23/32,434,590
+Skew-tent p=23/32,435,461
+Skew-tent p=23/32,436,1032
+Skew-tent p=23/32,437,264
+Skew-tent p=23/32,438,752
+Skew-tent p=23/32,439,738
+Skew-tent p=23/32,440,466
+Skew-tent p=23/32,441,587
+Skew-tent p=23/32,442,524
+Skew-tent p=23/32,443,724
+Skew-tent p=23/32,444,830
+Skew-tent p=23/32,445,585
+Skew-tent p=23/32,446,239
+Skew-tent p=23/32,447,423
+Skew-tent p=23/32,448,2092
+Skew-tent p=23/32,449,1229
+Skew-tent p=23/32,450,502
+Skew-tent p=23/32,451,1263
+Skew-tent p=23/32,452,2451
+Skew-tent p=23/32,453,637
+Skew-tent p=23/32,454,559
+Skew-tent p=23/32,455,1695
+Skew-tent p=23/32,456,1066
+Skew-tent p=23/32,457,42
+Skew-tent p=23/32,458,737
+Skew-tent p=23/32,459,415
+Skew-tent p=23/32,460,1067
+Skew-tent p=23/32,461,192
+Skew-tent p=23/32,462,181
+Skew-tent p=23/32,463,446
+Skew-tent p=23/32,464,877
+Skew-tent p=23/32,465,788
+Skew-tent p=23/32,466,536
+Skew-tent p=23/32,467,1767
+Skew-tent p=23/32,468,234
+Skew-tent p=23/32,469,721
+Skew-tent p=23/32,470,927
+Skew-tent p=23/32,471,1669
+Skew-tent p=23/32,472,216
+Skew-tent p=23/32,473,513
+Skew-tent p=23/32,474,1085
+Skew-tent p=23/32,475,706
+Skew-tent p=23/32,476,1339
+Skew-tent p=23/32,477,1067
+Skew-tent p=23/32,478,353
+Skew-tent p=23/32,479,680
+Skew-tent p=23/32,480,1051
+Skew-tent p=23/32,481,2230
+Skew-tent p=23/32,482,794
+Skew-tent p=23/32,483,487
+Skew-tent p=23/32,484,1425
+Skew-tent p=23/32,485,331
+Skew-tent p=23/32,486,1162
+Skew-tent p=23/32,487,532
+Skew-tent p=23/32,488,346
+Skew-tent p=23/32,489,459
+Skew-tent p=23/32,490,674
+Skew-tent p=23/32,491,360
+Skew-tent p=23/32,492,2011
+Skew-tent p=23/32,493,136
+Skew-tent p=23/32,494,1710
+Skew-tent p=23/32,495,976
+Skew-tent p=23/32,496,34
+Skew-tent p=23/32,497,228
+Skew-tent p=23/32,498,1139
+Skew-tent p=23/32,499,702
+Skew-tent p=23/32,500,615
+Skew-tent p=17/64,1,291
+Skew-tent p=17/64,2,921
+Skew-tent p=17/64,3,967
+Skew-tent p=17/64,4,2053
+Skew-tent p=17/64,5,912
+Skew-tent p=17/64,6,1609
+Skew-tent p=17/64,7,743
+Skew-tent p=17/64,8,722
+Skew-tent p=17/64,9,241
+Skew-tent p=17/64,10,1610
+Skew-tent p=17/64,11,1867
+Skew-tent p=17/64,12,2361
+Skew-tent p=17/64,13,499
+Skew-tent p=17/64,14,229
+Skew-tent p=17/64,15,436
+Skew-tent p=17/64,16,2413
+Skew-tent p=17/64,17,1336
+Skew-tent p=17/64,18,428
+Skew-tent p=17/64,19,2023
+Skew-tent p=17/64,20,389
+Skew-tent p=17/64,21,552
+Skew-tent p=17/64,22,1125
+Skew-tent p=17/64,23,822
+Skew-tent p=17/64,24,456
+Skew-tent p=17/64,25,1465
+Skew-tent p=17/64,26,1011
+Skew-tent p=17/64,27,2088
+Skew-tent p=17/64,28,758
+Skew-tent p=17/64,29,915
+Skew-tent p=17/64,30,1872
+Skew-tent p=17/64,31,459
+Skew-tent p=17/64,32,786
+Skew-tent p=17/64,33,764
+Skew-tent p=17/64,34,1561
+Skew-tent p=17/64,35,2463
+Skew-tent p=17/64,36,1046
+Skew-tent p=17/64,37,975
+Skew-tent p=17/64,38,1860
+Skew-tent p=17/64,39,940
+Skew-tent p=17/64,40,402
+Skew-tent p=17/64,41,781
+Skew-tent p=17/64,42,149
+Skew-tent p=17/64,43,1153
+Skew-tent p=17/64,44,508
+Skew-tent p=17/64,45,736
+Skew-tent p=17/64,46,301
+Skew-tent p=17/64,47,1649
+Skew-tent p=17/64,48,1223
+Skew-tent p=17/64,49,1786
+Skew-tent p=17/64,50,2628
+Skew-tent p=17/64,51,1629
+Skew-tent p=17/64,52,683
+Skew-tent p=17/64,53,1041
+Skew-tent p=17/64,54,656
+Skew-tent p=17/64,55,2456
+Skew-tent p=17/64,56,2139
+Skew-tent p=17/64,57,482
+Skew-tent p=17/64,58,1179
+Skew-tent p=17/64,59,2326
+Skew-tent p=17/64,60,364
+Skew-tent p=17/64,61,1028
+Skew-tent p=17/64,62,454
+Skew-tent p=17/64,63,2936
+Skew-tent p=17/64,64,677
+Skew-tent p=17/64,65,1072
+Skew-tent p=17/64,66,258
+Skew-tent p=17/64,67,491
+Skew-tent p=17/64,68,4583
+Skew-tent p=17/64,69,1056
+Skew-tent p=17/64,70,1382
+Skew-tent p=17/64,71,687
+Skew-tent p=17/64,72,307
+Skew-tent p=17/64,73,535
+Skew-tent p=17/64,74,1378
+Skew-tent p=17/64,75,1796
+Skew-tent p=17/64,76,843
+Skew-tent p=17/64,77,297
+Skew-tent p=17/64,78,884
+Skew-tent p=17/64,79,1244
+Skew-tent p=17/64,80,222
+Skew-tent p=17/64,81,3015
+Skew-tent p=17/64,82,1362
+Skew-tent p=17/64,83,1299
+Skew-tent p=17/64,84,904
+Skew-tent p=17/64,85,833
+Skew-tent p=17/64,86,2284
+Skew-tent p=17/64,87,1934
+Skew-tent p=17/64,88,1603
+Skew-tent p=17/64,89,215
+Skew-tent p=17/64,90,1205
+Skew-tent p=17/64,91,710
+Skew-tent p=17/64,92,976
+Skew-tent p=17/64,93,1089
+Skew-tent p=17/64,94,1860
+Skew-tent p=17/64,95,1165
+Skew-tent p=17/64,96,3950
+Skew-tent p=17/64,97,3194
+Skew-tent p=17/64,98,1402
+Skew-tent p=17/64,99,894
+Skew-tent p=17/64,100,2041
+Skew-tent p=17/64,101,603
+Skew-tent p=17/64,102,1197
+Skew-tent p=17/64,103,1209
+Skew-tent p=17/64,104,455
+Skew-tent p=17/64,105,1596
+Skew-tent p=17/64,106,1101
+Skew-tent p=17/64,107,1011
+Skew-tent p=17/64,108,51
+Skew-tent p=17/64,109,1668
+Skew-tent p=17/64,110,597
+Skew-tent p=17/64,111,296
+Skew-tent p=17/64,112,98
+Skew-tent p=17/64,113,3315
+Skew-tent p=17/64,114,805
+Skew-tent p=17/64,115,1744
+Skew-tent p=17/64,116,426
+Skew-tent p=17/64,117,1396
+Skew-tent p=17/64,118,689
+Skew-tent p=17/64,119,988
+Skew-tent p=17/64,120,2577
+Skew-tent p=17/64,121,991
+Skew-tent p=17/64,122,546
+Skew-tent p=17/64,123,2671
+Skew-tent p=17/64,124,1660
+Skew-tent p=17/64,125,657
+Skew-tent p=17/64,126,1272
+Skew-tent p=17/64,127,809
+Skew-tent p=17/64,128,520
+Skew-tent p=17/64,129,1604
+Skew-tent p=17/64,130,917
+Skew-tent p=17/64,131,1505
+Skew-tent p=17/64,132,351
+Skew-tent p=17/64,133,1132
+Skew-tent p=17/64,134,624
+Skew-tent p=17/64,135,1994
+Skew-tent p=17/64,136,387
+Skew-tent p=17/64,137,1347
+Skew-tent p=17/64,138,1031
+Skew-tent p=17/64,139,1631
+Skew-tent p=17/64,140,618
+Skew-tent p=17/64,141,1198
+Skew-tent p=17/64,142,451
+Skew-tent p=17/64,143,713
+Skew-tent p=17/64,144,1989
+Skew-tent p=17/64,145,1342
+Skew-tent p=17/64,146,694
+Skew-tent p=17/64,147,1848
+Skew-tent p=17/64,148,1336
+Skew-tent p=17/64,149,769
+Skew-tent p=17/64,150,1525
+Skew-tent p=17/64,151,546
+Skew-tent p=17/64,152,1607
+Skew-tent p=17/64,153,667
+Skew-tent p=17/64,154,1294
+Skew-tent p=17/64,155,857
+Skew-tent p=17/64,156,1535
+Skew-tent p=17/64,157,433
+Skew-tent p=17/64,158,1946
+Skew-tent p=17/64,159,1380
+Skew-tent p=17/64,160,811
+Skew-tent p=17/64,161,788
+Skew-tent p=17/64,162,796
+Skew-tent p=17/64,163,1864
+Skew-tent p=17/64,164,1930
+Skew-tent p=17/64,165,521
+Skew-tent p=17/64,166,805
+Skew-tent p=17/64,167,988
+Skew-tent p=17/64,168,450
+Skew-tent p=17/64,169,966
+Skew-tent p=17/64,170,3023
+Skew-tent p=17/64,171,1108
+Skew-tent p=17/64,172,486
+Skew-tent p=17/64,173,1910
+Skew-tent p=17/64,174,1728
+Skew-tent p=17/64,175,1741
+Skew-tent p=17/64,176,1736
+Skew-tent p=17/64,177,187
+Skew-tent p=17/64,178,590
+Skew-tent p=17/64,179,1642
+Skew-tent p=17/64,180,1234
+Skew-tent p=17/64,181,791
+Skew-tent p=17/64,182,777
+Skew-tent p=17/64,183,1045
+Skew-tent p=17/64,184,5041
+Skew-tent p=17/64,185,1170
+Skew-tent p=17/64,186,1135
+Skew-tent p=17/64,187,1161
+Skew-tent p=17/64,188,687
+Skew-tent p=17/64,189,487
+Skew-tent p=17/64,190,696
+Skew-tent p=17/64,191,3031
+Skew-tent p=17/64,192,1214
+Skew-tent p=17/64,193,1217
+Skew-tent p=17/64,194,1758
+Skew-tent p=17/64,195,1335
+Skew-tent p=17/64,196,1039
+Skew-tent p=17/64,197,1632
+Skew-tent p=17/64,198,949
+Skew-tent p=17/64,199,468
+Skew-tent p=17/64,200,804
+Skew-tent p=17/64,201,2159
+Skew-tent p=17/64,202,869
+Skew-tent p=17/64,203,729
+Skew-tent p=17/64,204,1118
+Skew-tent p=17/64,205,2045
+Skew-tent p=17/64,206,2370
+Skew-tent p=17/64,207,1038
+Skew-tent p=17/64,208,833
+Skew-tent p=17/64,209,1829
+Skew-tent p=17/64,210,1634
+Skew-tent p=17/64,211,659
+Skew-tent p=17/64,212,1496
+Skew-tent p=17/64,213,792
+Skew-tent p=17/64,214,2439
+Skew-tent p=17/64,215,702
+Skew-tent p=17/64,216,465
+Skew-tent p=17/64,217,422
+Skew-tent p=17/64,218,787
+Skew-tent p=17/64,219,987
+Skew-tent p=17/64,220,2152
+Skew-tent p=17/64,221,775
+Skew-tent p=17/64,222,568
+Skew-tent p=17/64,223,793
+Skew-tent p=17/64,224,1577
+Skew-tent p=17/64,225,539
+Skew-tent p=17/64,226,739
+Skew-tent p=17/64,227,1630
+Skew-tent p=17/64,228,1778
+Skew-tent p=17/64,229,1551
+Skew-tent p=17/64,230,547
+Skew-tent p=17/64,231,1388
+Skew-tent p=17/64,232,125
+Skew-tent p=17/64,233,2252
+Skew-tent p=17/64,234,2360
+Skew-tent p=17/64,235,1578
+Skew-tent p=17/64,236,1617
+Skew-tent p=17/64,237,524
+Skew-tent p=17/64,238,570
+Skew-tent p=17/64,239,2958
+Skew-tent p=17/64,240,1663
+Skew-tent p=17/64,241,1308
+Skew-tent p=17/64,242,721
+Skew-tent p=17/64,243,1398
+Skew-tent p=17/64,244,741
+Skew-tent p=17/64,245,1198
+Skew-tent p=17/64,246,1015
+Skew-tent p=17/64,247,862
+Skew-tent p=17/64,248,507
+Skew-tent p=17/64,249,11
+Skew-tent p=17/64,250,321
+Skew-tent p=17/64,251,1208
+Skew-tent p=17/64,252,916
+Skew-tent p=17/64,253,930
+Skew-tent p=17/64,254,322
+Skew-tent p=17/64,255,2052
+Skew-tent p=17/64,256,532
+Skew-tent p=17/64,257,850
+Skew-tent p=17/64,258,792
+Skew-tent p=17/64,259,808
+Skew-tent p=17/64,260,714
+Skew-tent p=17/64,261,1001
+Skew-tent p=17/64,262,720
+Skew-tent p=17/64,263,358
+Skew-tent p=17/64,264,473
+Skew-tent p=17/64,265,1082
+Skew-tent p=17/64,266,863
+Skew-tent p=17/64,267,4381
+Skew-tent p=17/64,268,790
+Skew-tent p=17/64,269,834
+Skew-tent p=17/64,270,1083
+Skew-tent p=17/64,271,703
+Skew-tent p=17/64,272,1233
+Skew-tent p=17/64,273,2087
+Skew-tent p=17/64,274,1742
+Skew-tent p=17/64,275,1552
+Skew-tent p=17/64,276,552
+Skew-tent p=17/64,277,2209
+Skew-tent p=17/64,278,579
+Skew-tent p=17/64,279,1086
+Skew-tent p=17/64,280,1683
+Skew-tent p=17/64,281,1055
+Skew-tent p=17/64,282,2807
+Skew-tent p=17/64,283,1210
+Skew-tent p=17/64,284,1205
+Skew-tent p=17/64,285,260
+Skew-tent p=17/64,286,1356
+Skew-tent p=17/64,287,706
+Skew-tent p=17/64,288,946
+Skew-tent p=17/64,289,2799
+Skew-tent p=17/64,290,689
+Skew-tent p=17/64,291,1196
+Skew-tent p=17/64,292,967
+Skew-tent p=17/64,293,949
+Skew-tent p=17/64,294,1298
+Skew-tent p=17/64,295,302
+Skew-tent p=17/64,296,631
+Skew-tent p=17/64,297,829
+Skew-tent p=17/64,298,775
+Skew-tent p=17/64,299,1280
+Skew-tent p=17/64,300,838
+Skew-tent p=17/64,301,1843
+Skew-tent p=17/64,302,822
+Skew-tent p=17/64,303,592
+Skew-tent p=17/64,304,1562
+Skew-tent p=17/64,305,373
+Skew-tent p=17/64,306,517
+Skew-tent p=17/64,307,885
+Skew-tent p=17/64,308,1697
+Skew-tent p=17/64,309,1070
+Skew-tent p=17/64,310,670
+Skew-tent p=17/64,311,926
+Skew-tent p=17/64,312,2062
+Skew-tent p=17/64,313,1204
+Skew-tent p=17/64,314,251
+Skew-tent p=17/64,315,2694
+Skew-tent p=17/64,316,2117
+Skew-tent p=17/64,317,952
+Skew-tent p=17/64,318,324
+Skew-tent p=17/64,319,351
+Skew-tent p=17/64,320,500
+Skew-tent p=17/64,321,370
+Skew-tent p=17/64,322,1267
+Skew-tent p=17/64,323,500
+Skew-tent p=17/64,324,599
+Skew-tent p=17/64,325,833
+Skew-tent p=17/64,326,1946
+Skew-tent p=17/64,327,91
+Skew-tent p=17/64,328,1618
+Skew-tent p=17/64,329,2677
+Skew-tent p=17/64,330,402
+Skew-tent p=17/64,331,1813
+Skew-tent p=17/64,332,458
+Skew-tent p=17/64,333,1767
+Skew-tent p=17/64,334,1271
+Skew-tent p=17/64,335,1313
+Skew-tent p=17/64,336,506
+Skew-tent p=17/64,337,2052
+Skew-tent p=17/64,338,416
+Skew-tent p=17/64,339,1267
+Skew-tent p=17/64,340,1165
+Skew-tent p=17/64,341,239
+Skew-tent p=17/64,342,1394
+Skew-tent p=17/64,343,2548
+Skew-tent p=17/64,344,1460
+Skew-tent p=17/64,345,778
+Skew-tent p=17/64,346,1141
+Skew-tent p=17/64,347,38
+Skew-tent p=17/64,348,503
+Skew-tent p=17/64,349,251
+Skew-tent p=17/64,350,2068
+Skew-tent p=17/64,351,943
+Skew-tent p=17/64,352,2068
+Skew-tent p=17/64,353,1531
+Skew-tent p=17/64,354,472
+Skew-tent p=17/64,355,459
+Skew-tent p=17/64,356,1278
+Skew-tent p=17/64,357,1768
+Skew-tent p=17/64,358,1283
+Skew-tent p=17/64,359,2109
+Skew-tent p=17/64,360,764
+Skew-tent p=17/64,361,990
+Skew-tent p=17/64,362,1237
+Skew-tent p=17/64,363,1751
+Skew-tent p=17/64,364,1288
+Skew-tent p=17/64,365,446
+Skew-tent p=17/64,366,1656
+Skew-tent p=17/64,367,1459
+Skew-tent p=17/64,368,1495
+Skew-tent p=17/64,369,2422
+Skew-tent p=17/64,370,568
+Skew-tent p=17/64,371,881
+Skew-tent p=17/64,372,725
+Skew-tent p=17/64,373,910
+Skew-tent p=17/64,374,772
+Skew-tent p=17/64,375,3259
+Skew-tent p=17/64,376,2444
+Skew-tent p=17/64,377,1192
+Skew-tent p=17/64,378,1899
+Skew-tent p=17/64,379,424
+Skew-tent p=17/64,380,660
+Skew-tent p=17/64,381,1716
+Skew-tent p=17/64,382,2753
+Skew-tent p=17/64,383,1603
+Skew-tent p=17/64,384,789
+Skew-tent p=17/64,385,381
+Skew-tent p=17/64,386,279
+Skew-tent p=17/64,387,1669
+Skew-tent p=17/64,388,884
+Skew-tent p=17/64,389,674
+Skew-tent p=17/64,390,1034
+Skew-tent p=17/64,391,791
+Skew-tent p=17/64,392,1210
+Skew-tent p=17/64,393,486
+Skew-tent p=17/64,394,643
+Skew-tent p=17/64,395,604
+Skew-tent p=17/64,396,1051
+Skew-tent p=17/64,397,362
+Skew-tent p=17/64,398,2287
+Skew-tent p=17/64,399,1145
+Skew-tent p=17/64,400,916
+Skew-tent p=17/64,401,3096
+Skew-tent p=17/64,402,2277
+Skew-tent p=17/64,403,1458
+Skew-tent p=17/64,404,360
+Skew-tent p=17/64,405,476
+Skew-tent p=17/64,406,613
+Skew-tent p=17/64,407,525
+Skew-tent p=17/64,408,2241
+Skew-tent p=17/64,409,1113
+Skew-tent p=17/64,410,1910
+Skew-tent p=17/64,411,329
+Skew-tent p=17/64,412,773
+Skew-tent p=17/64,413,393
+Skew-tent p=17/64,414,1898
+Skew-tent p=17/64,415,2362
+Skew-tent p=17/64,416,362
+Skew-tent p=17/64,417,1307
+Skew-tent p=17/64,418,254
+Skew-tent p=17/64,419,1829
+Skew-tent p=17/64,420,994
+Skew-tent p=17/64,421,788
+Skew-tent p=17/64,422,1512
+Skew-tent p=17/64,423,931
+Skew-tent p=17/64,424,1222
+Skew-tent p=17/64,425,1282
+Skew-tent p=17/64,426,1179
+Skew-tent p=17/64,427,621
+Skew-tent p=17/64,428,520
+Skew-tent p=17/64,429,926
+Skew-tent p=17/64,430,531
+Skew-tent p=17/64,431,2690
+Skew-tent p=17/64,432,1368
+Skew-tent p=17/64,433,682
+Skew-tent p=17/64,434,3085
+Skew-tent p=17/64,435,1273
+Skew-tent p=17/64,436,1630
+Skew-tent p=17/64,437,306
+Skew-tent p=17/64,438,361
+Skew-tent p=17/64,439,1781
+Skew-tent p=17/64,440,629
+Skew-tent p=17/64,441,2149
+Skew-tent p=17/64,442,1167
+Skew-tent p=17/64,443,858
+Skew-tent p=17/64,444,315
+Skew-tent p=17/64,445,1132
+Skew-tent p=17/64,446,712
+Skew-tent p=17/64,447,574
+Skew-tent p=17/64,448,663
+Skew-tent p=17/64,449,196
+Skew-tent p=17/64,450,2432
+Skew-tent p=17/64,451,2717
+Skew-tent p=17/64,452,1791
+Skew-tent p=17/64,453,1910
+Skew-tent p=17/64,454,1036
+Skew-tent p=17/64,455,1003
+Skew-tent p=17/64,456,1631
+Skew-tent p=17/64,457,147
+Skew-tent p=17/64,458,837
+Skew-tent p=17/64,459,1418
+Skew-tent p=17/64,460,958
+Skew-tent p=17/64,461,1546
+Skew-tent p=17/64,462,1323
+Skew-tent p=17/64,463,602
+Skew-tent p=17/64,464,16
+Skew-tent p=17/64,465,5010
+Skew-tent p=17/64,466,2012
+Skew-tent p=17/64,467,1684
+Skew-tent p=17/64,468,672
+Skew-tent p=17/64,469,577
+Skew-tent p=17/64,470,988
+Skew-tent p=17/64,471,464
+Skew-tent p=17/64,472,431
+Skew-tent p=17/64,473,1138
+Skew-tent p=17/64,474,2293
+Skew-tent p=17/64,475,1192
+Skew-tent p=17/64,476,1718
+Skew-tent p=17/64,477,408
+Skew-tent p=17/64,478,189
+Skew-tent p=17/64,479,1263
+Skew-tent p=17/64,480,773
+Skew-tent p=17/64,481,3027
+Skew-tent p=17/64,482,1175
+Skew-tent p=17/64,483,1125
+Skew-tent p=17/64,484,375
+Skew-tent p=17/64,485,760
+Skew-tent p=17/64,486,688
+Skew-tent p=17/64,487,1229
+Skew-tent p=17/64,488,1381
+Skew-tent p=17/64,489,1425
+Skew-tent p=17/64,490,1574
+Skew-tent p=17/64,491,1475
+Skew-tent p=17/64,492,1452
+Skew-tent p=17/64,493,937
+Skew-tent p=17/64,494,913
+Skew-tent p=17/64,495,2036
+Skew-tent p=17/64,496,1292
+Skew-tent p=17/64,497,430
+Skew-tent p=17/64,498,940
+Skew-tent p=17/64,499,1195
+Skew-tent p=17/64,500,1015

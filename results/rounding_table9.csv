@@ -1,0 +1,4 @@
+map,floor_lambda_max,halfup_lambda_max,floor_C_max_pct,halfup_C_max_pct,halfup_mean_transient
+Logistic,119,162,67.137,96.165,62.6072
+Symmetric tent,16,16,99.998,99.998,13.0003
+Skew-tent p=3/8,566,184,77.502,72.522,37.0745

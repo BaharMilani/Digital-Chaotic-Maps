@@ -1,0 +1,19 @@
+bits,map,endpoint,lambda_max,C_max_pct,pi_long_pct,zero_basin_size
+8,Logistic,sat,4,98.8281,98.8281,1
+8,Logistic,wrap,4,98.4375,98.4375,2
+8,Symmetric tent,sat,8,99.6094,99.6094,1
+8,Symmetric tent,wrap,1,100.0,100.0,256
+8,Skew-tent p=3/8,sat,29,87.8906,87.8906,1
+8,Skew-tent p=3/8,wrap,29,81.25,81.25,18
+12,Logistic,sat,9,97.3389,97.3389,1
+12,Logistic,wrap,9,97.168,97.168,8
+12,Symmetric tent,sat,12,99.9756,99.9756,1
+12,Symmetric tent,wrap,1,100.0,100.0,4096
+12,Skew-tent p=3/8,sat,83,59.9609,59.9609,1
+12,Skew-tent p=3/8,wrap,83,59.9609,59.9609,372
+16,Logistic,sat,119,67.1371,30.2856,1
+16,Logistic,wrap,119,67.1356,30.2856,2
+16,Symmetric tent,sat,16,99.9985,99.9985,1
+16,Symmetric tent,wrap,1,100.0,100.0,65536
+16,Skew-tent p=3/8,sat,566,77.5024,77.5024,1
+16,Skew-tent p=3/8,wrap,566,77.5024,77.5024,959

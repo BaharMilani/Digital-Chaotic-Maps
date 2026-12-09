@@ -1,0 +1,6 @@
+map,peak_reachability,predicted_zero_basin,observed_zero_basin,peak_eventual_period,predicted_delta_times_M,observed_delta_times_M
+Logistic,1,2,2,79,-78,-78
+Symmetric tent,65535,65536,65536,16,-983025,-983025
+Skew-tent 3/8,958,959,959,148,-140826,-140826
+Skew-tent 23/32,392,393,393,1550,-607208,-607208
+Skew-tent 17/64,217,218,218,3527,-765142,-765142

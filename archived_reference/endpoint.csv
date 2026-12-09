@@ -1,0 +1,7 @@
+map,peak,hit_peak_count,wrap_zero_basin_predicted,wrap_zero_basin_direct
+logistic,1/2,1,2,2
+tent,1/2,65535,65536,65536
+skew,3/8,958,959,959
+skew,23/32,392,393,393
+skew,17/64,217,218,218
+skew,65/128,611,612,612

@@ -1,0 +1,16 @@
+objective,peak_p,value
+Maximum period,65/128,5240
+Maximum period,123/128,4139
+Maximum period,111/128,3927
+Mean period,65/128,5162.127471923828
+Mean period,123/128,4116.067718505859
+Mean period,53/128,3438.1640625
+Longest-cycle prob (%),64/128,99.998474
+Longest-cycle prob (%),42/128,99.996948
+Longest-cycle prob (%),56/128,99.911499
+Dominant period,65/128,5240
+Dominant period,123/128,4139
+Dominant period,111/128,3927
+Effective basins,119/128,4.585854140640807
+Effective basins,115/128,4.4317385547937125
+Effective basins,32/128,4.256028103739721

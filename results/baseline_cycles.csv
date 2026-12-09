@@ -1,0 +1,68 @@
+bits,map,endpoint,cycle_id,basin_size,state_period,msb_period,lsb_period
+8,Logistic,sat,0,1,1,1,1
+8,Logistic,sat,1,253,4,4,4
+8,Logistic,sat,2,2,1,1,1
+8,Logistic,wrap,0,2,1,1,1
+8,Logistic,wrap,1,252,4,4,4
+8,Logistic,wrap,2,2,1,1,1
+8,Symmetric tent,sat,0,1,1,1,1
+8,Symmetric tent,sat,1,255,8,8,8
+8,Symmetric tent,wrap,0,256,1,1,1
+8,Skew-tent p=3/8,sat,0,1,1,1,1
+8,Skew-tent p=3/8,sat,1,225,29,29,29
+8,Skew-tent p=3/8,sat,2,30,7,7,7
+8,Skew-tent p=3/8,wrap,0,18,1,1,1
+8,Skew-tent p=3/8,wrap,1,208,29,29,29
+8,Skew-tent p=3/8,wrap,2,30,7,7,7
+12,Logistic,sat,0,1,1,1,1
+12,Logistic,sat,1,98,8,8,8
+12,Logistic,sat,2,8,3,3,1
+12,Logistic,sat,3,3987,9,9,9
+12,Logistic,sat,4,2,1,1,1
+12,Logistic,wrap,0,8,1,1,1
+12,Logistic,wrap,1,98,8,8,8
+12,Logistic,wrap,2,8,3,3,1
+12,Logistic,wrap,3,3980,9,9,9
+12,Logistic,wrap,4,2,1,1,1
+12,Symmetric tent,sat,0,1,1,1,1
+12,Symmetric tent,sat,1,4095,12,12,12
+12,Symmetric tent,wrap,0,4096,1,1,1
+12,Skew-tent p=3/8,sat,0,1,1,1,1
+12,Skew-tent p=3/8,sat,1,2456,83,83,83
+12,Skew-tent p=3/8,sat,2,1630,12,12,12
+12,Skew-tent p=3/8,sat,3,9,2,1,2
+12,Skew-tent p=3/8,wrap,0,372,1,1,1
+12,Skew-tent p=3/8,wrap,1,2456,83,83,83
+12,Skew-tent p=3/8,wrap,2,1259,12,12,12
+12,Skew-tent p=3/8,wrap,3,9,2,1,2
+16,Logistic,sat,0,1,1,1,1
+16,Logistic,sat,1,43999,79,79,79
+16,Logistic,sat,2,19848,119,119,119
+16,Logistic,sat,3,1574,18,18,18
+16,Logistic,sat,4,112,7,7,7
+16,Logistic,sat,5,2,1,1,1
+16,Logistic,wrap,0,2,1,1,1
+16,Logistic,wrap,1,43998,79,79,79
+16,Logistic,wrap,2,19848,119,119,119
+16,Logistic,wrap,3,1574,18,18,18
+16,Logistic,wrap,4,112,7,7,7
+16,Logistic,wrap,5,2,1,1,1
+16,Symmetric tent,sat,0,1,1,1,1
+16,Symmetric tent,sat,1,65535,16,16,16
+16,Symmetric tent,wrap,0,65536,1,1,1
+16,Skew-tent p=3/8,sat,0,1,1,1,1
+16,Skew-tent p=3/8,sat,1,50792,566,566,566
+16,Skew-tent p=3/8,sat,2,4316,49,49,49
+16,Skew-tent p=3/8,sat,3,9852,148,148,148
+16,Skew-tent p=3/8,sat,4,314,29,29,29
+16,Skew-tent p=3/8,sat,5,135,7,7,7
+16,Skew-tent p=3/8,sat,6,123,18,18,18
+16,Skew-tent p=3/8,sat,7,3,3,3,3
+16,Skew-tent p=3/8,wrap,0,959,1,1,1
+16,Skew-tent p=3/8,wrap,1,50792,566,566,566
+16,Skew-tent p=3/8,wrap,2,4316,49,49,49
+16,Skew-tent p=3/8,wrap,3,8894,148,148,148
+16,Skew-tent p=3/8,wrap,4,314,29,29,29
+16,Skew-tent p=3/8,wrap,5,135,7,7,7
+16,Skew-tent p=3/8,wrap,6,123,18,18,18
+16,Skew-tent p=3/8,wrap,7,3,3,3,3

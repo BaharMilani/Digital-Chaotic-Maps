@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the version-specific archived release."
+title: "Digital Chaotic Maps: Computational Reproducibility Framework"
+type: software
+authors:
+  - family-names: Milani
+    given-names: Bahar
+    affiliation: "Bandırma Onyedi Eylül University"
+    orcid: "https://orcid.org/0000-0002-5295-4215"
+version: 1.0.0

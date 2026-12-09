@@ -1,0 +1,4 @@
+bits,smallest_max_period,largest_max_period,maximizing_j,maximizing_p,largest_basin_at_max_pct
+8,2,132,9,9/32,92.188
+12,12,417,27,27/32,97.754
+16,16,1550,23,23/32,64.908
