@@ -4,4 +4,4 @@
 
 - Preserve original scientific scripts and CSV inputs.
 - Add repository documentation, citation metadata, integrity checks, small-state tests and data-based plots.
-- Public release awaits author license approval and final verification.
+- Author approved MIT for code and CC BY 4.0 for research materials; final verification remains pending.
